@@ -25,7 +25,7 @@
     "current_ratio": 1.625,
     "quick_ratio": 1.533,
     "debt_to_equity": 127.531,
-    "dividend_yield": 48.0
+    "dividend_yield": 49.0
   },
   {
     "ticker": "AAP",
@@ -53,7 +53,7 @@
     "current_ratio": 1.63,
     "quick_ratio": 0.768,
     "debt_to_equity": 247.743,
-    "dividend_yield": 270.0
+    "dividend_yield": 275.0
   },
   {
     "ticker": "AAT",
@@ -81,7 +81,7 @@
     "current_ratio": 0.605,
     "quick_ratio": 0.566,
     "debt_to_equity": 164.177,
-    "dividend_yield": 702.0
+    "dividend_yield": 695.0
   },
   {
     "ticker": "ABCB",
@@ -109,7 +109,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 116.0
+    "dividend_yield": 115.0
   },
   {
     "ticker": "ABG",
@@ -124,7 +124,7 @@
     "mcap_sort": 3.733833216,
     "fcf_yield": 15.41,
     "roe": 11.82,
-    "pe": 8.032445,
+    "pe": 8.239303,
     "pbr": 0.9261519,
     "revenue_growth": -8.1,
     "gross_margin": 17.08,
@@ -165,7 +165,7 @@
     "current_ratio": 1.44,
     "quick_ratio": 1.32,
     "debt_to_equity": 102.403,
-    "dividend_yield": 244.0
+    "dividend_yield": 242.0
   },
   {
     "ticker": "ACAD",
@@ -292,7 +292,7 @@
     "mcap_sort": 2.561708288,
     "fcf_yield": -11.1,
     "roe": 7.76,
-    "pe": 23.012579,
+    "pe": 22.726707,
     "pbr": 1.3483933,
     "revenue_growth": 36.6,
     "gross_margin": 43.49,
@@ -333,7 +333,7 @@
     "current_ratio": 0.971,
     "quick_ratio": 0.887,
     "debt_to_equity": 14.347,
-    "dividend_yield": 235.0
+    "dividend_yield": 227.0
   },
   {
     "ticker": "ADAM",
@@ -361,7 +361,7 @@
     "current_ratio": 0.818,
     "quick_ratio": 0.775,
     "debt_to_equity": 944.619,
-    "dividend_yield": 2444.0
+    "dividend_yield": 2564.0
   },
   {
     "ticker": "ADEA",
@@ -376,7 +376,7 @@
     "mcap_sort": 1.967853568,
     "fcf_yield": 9.64,
     "roe": 25.91,
-    "pe": 16.663551,
+    "pe": 17.31068,
     "pbr": 4.0754285,
     "revenue_growth": -8.2,
     "gross_margin": 100.0,
@@ -389,7 +389,7 @@
     "current_ratio": 3.644,
     "quick_ratio": 3.523,
     "debt_to_equity": 80.796,
-    "dividend_yield": 116.0
+    "dividend_yield": 112.0
   },
   {
     "ticker": "ADIG",
@@ -501,7 +501,7 @@
     "current_ratio": 0.467,
     "quick_ratio": 0.325,
     "debt_to_equity": 216.437,
-    "dividend_yield": 221.0
+    "dividend_yield": 220.0
   },
   {
     "ticker": "ADUS",
@@ -516,7 +516,7 @@
     "mcap_sort": 2.195749888,
     "fcf_yield": 5.04,
     "roe": 9.96,
-    "pe": 19.607319,
+    "pe": 19.805042,
     "pbr": 1.8231044,
     "revenue_growth": 7.0,
     "gross_margin": 32.32,
@@ -557,7 +557,7 @@
     "current_ratio": 1.598,
     "quick_ratio": 0.393,
     "debt_to_equity": 105.951,
-    "dividend_yield": 252.0
+    "dividend_yield": 262.0
   },
   {
     "ticker": "AESI",
@@ -613,7 +613,7 @@
     "current_ratio": 1.642,
     "quick_ratio": 1.215,
     "debt_to_equity": null,
-    "dividend_yield": 853.0
+    "dividend_yield": 837.0
   },
   {
     "ticker": "AGO",
@@ -628,7 +628,7 @@
     "mcap_sort": 2.90180864,
     "fcf_yield": 12.16,
     "roe": 6.14,
-    "pe": 9.240897,
+    "pe": 9.332391,
     "pbr": 0.53650564,
     "revenue_growth": 0.9,
     "gross_margin": 89.57,
@@ -641,7 +641,7 @@
     "current_ratio": 0.991,
     "quick_ratio": 0.896,
     "debt_to_equity": 31.503,
-    "dividend_yield": 236.0
+    "dividend_yield": 230.0
   },
   {
     "ticker": "AGX",
@@ -669,7 +669,7 @@
     "current_ratio": 1.457,
     "quick_ratio": 1.427,
     "debt_to_equity": 1.233,
-    "dividend_yield": 81.0
+    "dividend_yield": 74.0
   },
   {
     "ticker": "AGYS",
@@ -753,7 +753,7 @@
     "current_ratio": 2.407,
     "quick_ratio": 1.642,
     "debt_to_equity": 53.557,
-    "dividend_yield": 190.0
+    "dividend_yield": 185.0
   },
   {
     "ticker": "AIR",
@@ -809,7 +809,7 @@
     "current_ratio": 1.314,
     "quick_ratio": 0.497,
     "debt_to_equity": 70.075,
-    "dividend_yield": 411.0
+    "dividend_yield": 398.0
   },
   {
     "ticker": "ALG",
@@ -837,7 +837,7 @@
     "current_ratio": 4.19,
     "quick_ratio": 2.352,
     "debt_to_equity": 21.211,
-    "dividend_yield": 97.0
+    "dividend_yield": 94.0
   },
   {
     "ticker": "ALGT",
@@ -1089,7 +1089,7 @@
     "current_ratio": 2.092,
     "quick_ratio": 1.48,
     "debt_to_equity": null,
-    "dividend_yield": 988.0
+    "dividend_yield": 922.0
   },
   {
     "ticker": "AMTM",
@@ -1132,7 +1132,7 @@
     "mcap_sort": 1.409450368,
     "fcf_yield": -30.05,
     "roe": 15.17,
-    "pe": 7.108659,
+    "pe": 7.0488214,
     "pbr": 1.0359758,
     "revenue_growth": 5.8,
     "gross_margin": 7.18,
@@ -1145,7 +1145,7 @@
     "current_ratio": 1.426,
     "quick_ratio": 0.435,
     "debt_to_equity": 78.096,
-    "dividend_yield": 191.0
+    "dividend_yield": 196.0
   },
   {
     "ticker": "ANIP",
@@ -1160,7 +1160,7 @@
     "mcap_sort": 1.786107392,
     "fcf_yield": 10.3,
     "roe": 20.45,
-    "pe": 15.37769,
+    "pe": 15.622266,
     "pbr": 2.6338196,
     "revenue_growth": 27.6,
     "gross_margin": 61.06,
@@ -1257,7 +1257,7 @@
     "current_ratio": 2.37,
     "quick_ratio": 2.242,
     "debt_to_equity": 53.446,
-    "dividend_yield": 1113.0
+    "dividend_yield": 1090.0
   },
   {
     "ticker": "APLE",
@@ -1285,7 +1285,7 @@
     "current_ratio": 0.922,
     "quick_ratio": 0.663,
     "debt_to_equity": 50.453,
-    "dividend_yield": 510.0
+    "dividend_yield": 517.0
   },
   {
     "ticker": "APOG",
@@ -1300,7 +1300,7 @@
     "mcap_sort": 0.90289888,
     "fcf_yield": 7.75,
     "roe": 13.11,
-    "pe": 13.805111,
+    "pe": 13.67405,
     "pbr": 1.7250878,
     "revenue_growth": 9.2,
     "gross_margin": 23.55,
@@ -1313,7 +1313,7 @@
     "current_ratio": 1.785,
     "quick_ratio": 1.178,
     "debt_to_equity": 73.226,
-    "dividend_yield": 249.0
+    "dividend_yield": 250.0
   },
   {
     "ticker": "ARCB",
@@ -1341,7 +1341,7 @@
     "current_ratio": 0.997,
     "quick_ratio": 0.926,
     "debt_to_equity": 33.388,
-    "dividend_yield": 39.0
+    "dividend_yield": 38.0
   },
   {
     "ticker": "ARLO",
@@ -1384,7 +1384,7 @@
     "mcap_sort": 4.960765952,
     "fcf_yield": 4.37,
     "roe": 22.63,
-    "pe": 14.287879,
+    "pe": 14.360406,
     "pbr": 3.104697,
     "revenue_growth": -3.0,
     "gross_margin": 67.54,
@@ -1397,7 +1397,7 @@
     "current_ratio": 1.459,
     "quick_ratio": 0.862,
     "debt_to_equity": 147.205,
-    "dividend_yield": 338.0
+    "dividend_yield": 325.0
   },
   {
     "ticker": "ARR",
@@ -1425,7 +1425,7 @@
     "current_ratio": 1.117,
     "quick_ratio": 0.589,
     "debt_to_equity": 825.45,
-    "dividend_yield": 2511.0
+    "dividend_yield": 2426.0
   },
   {
     "ticker": "ASO",
@@ -1453,7 +1453,7 @@
     "current_ratio": 1.626,
     "quick_ratio": 0.17,
     "debt_to_equity": 92.585,
-    "dividend_yield": 100.0
+    "dividend_yield": 105.0
   },
   {
     "ticker": "ASTE",
@@ -1481,7 +1481,7 @@
     "current_ratio": 2.312,
     "quick_ratio": 0.795,
     "debt_to_equity": 55.419,
-    "dividend_yield": 144.0
+    "dividend_yield": 139.0
   },
   {
     "ticker": "ASTH",
@@ -1537,7 +1537,7 @@
     "current_ratio": 3.456,
     "quick_ratio": 2.978,
     "debt_to_equity": 96.681,
-    "dividend_yield": 59.0
+    "dividend_yield": 52.0
   },
   {
     "ticker": "ATMU",
@@ -1552,7 +1552,7 @@
     "mcap_sort": 4.326577664,
     "fcf_yield": 2.66,
     "roe": 52.53,
-    "pe": 19.445255,
+    "pe": 19.733332,
     "pbr": 8.57971,
     "revenue_growth": 13.9,
     "gross_margin": 28.96,
@@ -1565,7 +1565,7 @@
     "current_ratio": 2.561,
     "quick_ratio": 1.623,
     "debt_to_equity": 198.691,
-    "dividend_yield": 47.0
+    "dividend_yield": 45.0
   },
   {
     "ticker": "AUB",
@@ -1593,7 +1593,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 499.0
+    "dividend_yield": 488.0
   },
   {
     "ticker": "AVA",
@@ -1608,7 +1608,7 @@
     "mcap_sort": 3.070512896,
     "fcf_yield": -11.61,
     "roe": 9.02,
-    "pe": 12.385135,
+    "pe": 12.302013,
     "pbr": 1.0849684,
     "revenue_growth": 4.5,
     "gross_margin": 66.19,
@@ -1621,7 +1621,7 @@
     "current_ratio": 0.957,
     "quick_ratio": 0.251,
     "debt_to_equity": 123.039,
-    "dividend_yield": 548.0
+    "dividend_yield": 537.0
   },
   {
     "ticker": "AVPT",
@@ -1636,7 +1636,7 @@
     "mcap_sort": 3.991457024,
     "fcf_yield": 1.9,
     "roe": 16.92,
-    "pe": 52.777775,
+    "pe": 55.88235,
     "pbr": 9.143407,
     "revenue_growth": 19.5,
     "gross_margin": 72.91,
@@ -1664,7 +1664,7 @@
     "mcap_sort": 7.503328256,
     "fcf_yield": 2.83,
     "roe": 36.0,
-    "pe": 23.882822,
+    "pe": 23.914667,
     "pbr": 8.408025,
     "revenue_growth": 11.9,
     "gross_margin": 39.61,
@@ -1677,7 +1677,7 @@
     "current_ratio": 1.452,
     "quick_ratio": 0.897,
     "debt_to_equity": 62.016,
-    "dividend_yield": 84.0
+    "dividend_yield": 83.0
   },
   {
     "ticker": "AWR",
@@ -1692,7 +1692,7 @@
     "mcap_sort": 3.520044544,
     "fcf_yield": -0.92,
     "roe": 13.4,
-    "pe": 24.328768,
+    "pe": 24.59834,
     "pbr": 3.0798044,
     "revenue_growth": 5.4,
     "gross_margin": 57.71,
@@ -1705,7 +1705,7 @@
     "current_ratio": 0.881,
     "quick_ratio": 0.703,
     "debt_to_equity": 79.987,
-    "dividend_yield": 234.0
+    "dividend_yield": 236.0
   },
   {
     "ticker": "AX",
@@ -1720,7 +1720,7 @@
     "mcap_sort": 4.584192512,
     "fcf_yield": 0,
     "roe": 16.69,
-    "pe": 9.268349,
+    "pe": 9.215507,
     "pbr": 1.3952765,
     "revenue_growth": 21.0,
     "gross_margin": 0.0,
@@ -1817,7 +1817,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 333.0
+    "dividend_yield": 328.0
   },
   {
     "ticker": "BANF",
@@ -1832,7 +1832,7 @@
     "mcap_sort": 3.315061504,
     "fcf_yield": 0,
     "roe": 13.57,
-    "pe": 13.110372,
+    "pe": 13.180481,
     "pbr": 1.6597084,
     "revenue_growth": 7.7,
     "gross_margin": 0.0,
@@ -1845,7 +1845,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 207.0
+    "dividend_yield": 211.0
   },
   {
     "ticker": "BANR",
@@ -1873,7 +1873,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 337.0
+    "dividend_yield": 339.0
   },
   {
     "ticker": "BBT",
@@ -1901,7 +1901,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 482.0
+    "dividend_yield": 472.0
   },
   {
     "ticker": "BCC",
@@ -1929,7 +1929,7 @@
     "current_ratio": 2.82,
     "quick_ratio": 1.342,
     "debt_to_equity": 27.401,
-    "dividend_yield": 163.0
+    "dividend_yield": 162.0
   },
   {
     "ticker": "BCPC",
@@ -1957,7 +1957,7 @@
     "current_ratio": 2.467,
     "quick_ratio": 1.291,
     "debt_to_equity": 10.736,
-    "dividend_yield": 60.0
+    "dividend_yield": 66.0
   },
   {
     "ticker": "BFAM",
@@ -2013,7 +2013,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 119.0
+    "dividend_yield": 114.0
   },
   {
     "ticker": "BFS",
@@ -2041,7 +2041,7 @@
     "current_ratio": 0.819,
     "quick_ratio": 0.819,
     "debt_to_equity": 347.797,
-    "dividend_yield": 870.0
+    "dividend_yield": 843.0
   },
   {
     "ticker": "BGC",
@@ -2069,7 +2069,7 @@
     "current_ratio": 1.531,
     "quick_ratio": 1.531,
     "debt_to_equity": 158.94,
-    "dividend_yield": 76.0
+    "dividend_yield": 74.0
   },
   {
     "ticker": "BHE",
@@ -2097,7 +2097,7 @@
     "current_ratio": 1.867,
     "quick_ratio": 1.041,
     "debt_to_equity": 23.764,
-    "dividend_yield": 110.0
+    "dividend_yield": 114.0
   },
   {
     "ticker": "BJRI",
@@ -2112,7 +2112,7 @@
     "mcap_sort": 1.46291072,
     "fcf_yield": 4.62,
     "roe": 11.95,
-    "pe": 32.270535,
+    "pe": 31.214952,
     "pbr": 3.563237,
     "revenue_growth": 8.6,
     "gross_margin": 16.02,
@@ -2140,7 +2140,7 @@
     "mcap_sort": 2.042979584,
     "fcf_yield": 6.29,
     "roe": 42.62,
-    "pe": 9.180555,
+    "pe": 9.013637,
     "pbr": 3.8411622,
     "revenue_growth": 2.6,
     "gross_margin": 58.96,
@@ -2153,7 +2153,7 @@
     "current_ratio": 2.192,
     "quick_ratio": 1.326,
     "debt_to_equity": 83.086,
-    "dividend_yield": 352.0
+    "dividend_yield": 353.0
   },
   {
     "ticker": "BKU",
@@ -2168,7 +2168,7 @@
     "mcap_sort": 2.613772544,
     "fcf_yield": 0,
     "roe": 9.36,
-    "pe": 10.161725,
+    "pe": 10.107239,
     "pbr": 0.9376011,
     "revenue_growth": 2.8,
     "gross_margin": 0.0,
@@ -2181,7 +2181,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 355.0
+    "dividend_yield": 350.0
   },
   {
     "ticker": "BL",
@@ -2196,7 +2196,7 @@
     "mcap_sort": 1.513956864,
     "fcf_yield": 9.38,
     "roe": 8.64,
-    "pe": 40.166664,
+    "pe": 40.78462,
     "pbr": 4.8965645,
     "revenue_growth": 8.5,
     "gross_margin": 75.72,
@@ -2265,7 +2265,7 @@
     "current_ratio": 2.481,
     "quick_ratio": 1.212,
     "debt_to_equity": 3.505,
-    "dividend_yield": 114.0
+    "dividend_yield": 110.0
   },
   {
     "ticker": "BNL",
@@ -2293,7 +2293,7 @@
     "current_ratio": 0.572,
     "quick_ratio": 0.569,
     "debt_to_equity": 96.583,
-    "dividend_yield": 651.0
+    "dividend_yield": 636.0
   },
   {
     "ticker": "BOH",
@@ -2308,7 +2308,7 @@
     "mcap_sort": 2.300772864,
     "fcf_yield": 0,
     "roe": 13.63,
-    "pe": 10.367492,
+    "pe": 10.099828,
     "pbr": 1.5534906,
     "revenue_growth": 8.8,
     "gross_margin": 0.0,
@@ -2321,7 +2321,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 491.0
+    "dividend_yield": 477.0
   },
   {
     "ticker": "BOOT",
@@ -2336,7 +2336,7 @@
     "mcap_sort": 3.788000768,
     "fcf_yield": 0.08,
     "roe": 19.56,
-    "pe": 15.079762,
+    "pe": 15.33535,
     "pbr": 2.7602963,
     "revenue_growth": 15.1,
     "gross_margin": 37.88,
@@ -2392,7 +2392,7 @@
     "mcap_sort": 3.658055936,
     "fcf_yield": 9.84,
     "roe": 16.14,
-    "pe": 17.191208,
+    "pe": 18.190697,
     "pbr": 2.6862187,
     "revenue_growth": 79.2,
     "gross_margin": 50.9,
@@ -2405,7 +2405,7 @@
     "current_ratio": 1.394,
     "quick_ratio": 0.891,
     "debt_to_equity": 123.489,
-    "dividend_yield": 132.0
+    "dividend_yield": 128.0
   },
   {
     "ticker": "BTU",
@@ -2433,7 +2433,7 @@
     "current_ratio": 1.837,
     "quick_ratio": 0.925,
     "debt_to_equity": 11.523,
-    "dividend_yield": 202.0
+    "dividend_yield": 177.0
   },
   {
     "ticker": "BXMT",
@@ -2461,7 +2461,7 @@
     "current_ratio": 75.28,
     "quick_ratio": 75.109,
     "debt_to_equity": 501.942,
-    "dividend_yield": 1717.0
+    "dividend_yield": 1734.0
   },
   {
     "ticker": "CACC",
@@ -2476,7 +2476,7 @@
     "mcap_sort": 4.692328448,
     "fcf_yield": 0,
     "roe": 22.72,
-    "pe": 15.06248,
+    "pe": 15.028247,
     "pbr": 3.3774297,
     "revenue_growth": -75.6,
     "gross_margin": 93.55,
@@ -2517,7 +2517,7 @@
     "current_ratio": 1.096,
     "quick_ratio": 0.342,
     "debt_to_equity": 121.159,
-    "dividend_yield": 539.0
+    "dividend_yield": 517.0
   },
   {
     "ticker": "CAKE",
@@ -2545,7 +2545,7 @@
     "current_ratio": 0.356,
     "quick_ratio": 0.278,
     "debt_to_equity": 373.676,
-    "dividend_yield": 124.0
+    "dividend_yield": 127.0
   },
   {
     "ticker": "CALM",
@@ -2573,7 +2573,7 @@
     "current_ratio": 7.701,
     "quick_ratio": 5.509,
     "debt_to_equity": null,
-    "dividend_yield": 169.0
+    "dividend_yield": 170.0
   },
   {
     "ticker": "CALX",
@@ -2588,7 +2588,7 @@
     "mcap_sort": 2.334888704,
     "fcf_yield": 1.91,
     "roe": 6.02,
-    "pe": 54.75362,
+    "pe": 56.388058,
     "pbr": 3.3466206,
     "revenue_growth": 13.7,
     "gross_margin": 55.56,
@@ -2672,7 +2672,7 @@
     "mcap_sort": 1.332895744,
     "fcf_yield": 0,
     "roe": 21.03,
-    "pe": 7.9592085,
+    "pe": 7.910319,
     "pbr": 1.6287246,
     "revenue_growth": -9.2,
     "gross_margin": 0.0,
@@ -2700,7 +2700,7 @@
     "mcap_sort": 3.58241152,
     "fcf_yield": 0,
     "roe": 12.24,
-    "pe": 10.057195,
+    "pe": 10.363117,
     "pbr": 1.1784416,
     "revenue_growth": 24.3,
     "gross_margin": 0.0,
@@ -2713,7 +2713,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 282.0
+    "dividend_yield": 279.0
   },
   {
     "ticker": "CBRL",
@@ -2728,7 +2728,7 @@
     "mcap_sort": 1.42322496,
     "fcf_yield": 7.05,
     "roe": 14.97,
-    "pe": 20.871712,
+    "pe": 21.581633,
     "pbr": 2.9366841,
     "revenue_growth": 3.7,
     "gross_margin": 32.38,
@@ -2741,7 +2741,7 @@
     "current_ratio": 0.589,
     "quick_ratio": 0.099,
     "debt_to_equity": 213.86,
-    "dividend_yield": 156.0
+    "dividend_yield": 158.0
   },
   {
     "ticker": "CBU",
@@ -2769,7 +2769,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 365.0
+    "dividend_yield": 358.0
   },
   {
     "ticker": "CC",
@@ -2797,7 +2797,7 @@
     "current_ratio": 1.811,
     "quick_ratio": 0.907,
     "debt_to_equity": 2622.436,
-    "dividend_yield": 321.0
+    "dividend_yield": 318.0
   },
   {
     "ticker": "CCOI",
@@ -2853,7 +2853,7 @@
     "current_ratio": 4.542,
     "quick_ratio": 0.154,
     "debt_to_equity": 71.231,
-    "dividend_yield": 283.0
+    "dividend_yield": 296.0
   },
   {
     "ticker": "CE",
@@ -2896,7 +2896,7 @@
     "mcap_sort": 2.211454976,
     "fcf_yield": 11.37,
     "roe": 11.22,
-    "pe": 11.522876,
+    "pe": 11.636963,
     "pbr": 1.2528425,
     "revenue_growth": -20.7,
     "gross_margin": 33.58,
@@ -3021,7 +3021,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 484.0
+    "dividend_yield": 486.0
   },
   {
     "ticker": "CHCO",
@@ -3049,7 +3049,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 320.0
+    "dividend_yield": 322.0
   },
   {
     "ticker": "CHEF",
@@ -3064,7 +3064,7 @@
     "mcap_sort": 5.149918208,
     "fcf_yield": 3.09,
     "roe": 16.22,
-    "pe": 50.20763,
+    "pe": 50.854076,
     "pbr": 7.0399857,
     "revenue_growth": 11.2,
     "gross_margin": 24.66,
@@ -3133,7 +3133,7 @@
     "current_ratio": 0.942,
     "quick_ratio": 0.848,
     "debt_to_equity": 476.22,
-    "dividend_yield": 93.0
+    "dividend_yield": 90.0
   },
   {
     "ticker": "CNMD",
@@ -3148,7 +3148,7 @@
     "mcap_sort": 1.31462464,
     "fcf_yield": 8.14,
     "roe": 7.1,
-    "pe": 18.456066,
+    "pe": 19.34649,
     "pbr": 1.2430605,
     "revenue_growth": -0.7,
     "gross_margin": 54.79,
@@ -3176,7 +3176,7 @@
     "mcap_sort": 3.938561024,
     "fcf_yield": 8.75,
     "roe": 2.09,
-    "pe": 51.51592,
+    "pe": 49.61963,
     "pbr": 1.0868922,
     "revenue_growth": 14.2,
     "gross_margin": 17.27,
@@ -3189,7 +3189,7 @@
     "current_ratio": 1.71,
     "quick_ratio": 1.144,
     "debt_to_equity": 12.516,
-    "dividend_yield": 53.0
+    "dividend_yield": 49.0
   },
   {
     "ticker": "CNS",
@@ -3217,7 +3217,7 @@
     "current_ratio": 5.032,
     "quick_ratio": 4.993,
     "debt_to_equity": 17.691,
-    "dividend_yield": 427.0
+    "dividend_yield": 426.0
   },
   {
     "ticker": "CNXC",
@@ -3245,7 +3245,7 @@
     "current_ratio": 1.231,
     "quick_ratio": 0.934,
     "debt_to_equity": 298.575,
-    "dividend_yield": 542.0
+    "dividend_yield": 496.0
   },
   {
     "ticker": "CNXN",
@@ -3385,7 +3385,7 @@
     "current_ratio": 1.302,
     "quick_ratio": 1.15,
     "debt_to_equity": 396.533,
-    "dividend_yield": 58.0
+    "dividend_yield": 55.0
   },
   {
     "ticker": "CORT",
@@ -3469,7 +3469,7 @@
     "current_ratio": 0.918,
     "quick_ratio": 0.351,
     "debt_to_equity": 177.525,
-    "dividend_yield": 503.0
+    "dividend_yield": 485.0
   },
   {
     "ticker": "CPF",
@@ -3497,7 +3497,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 385.0
+    "dividend_yield": 379.0
   },
   {
     "ticker": "CPK",
@@ -3525,7 +3525,7 @@
     "current_ratio": 0.285,
     "quick_ratio": 0.172,
     "debt_to_equity": 104.121,
-    "dividend_yield": 226.0
+    "dividend_yield": 219.0
   },
   {
     "ticker": "CRC",
@@ -3553,7 +3553,7 @@
     "current_ratio": 0.506,
     "quick_ratio": 0.366,
     "debt_to_equity": 44.76,
-    "dividend_yield": 431.0
+    "dividend_yield": 400.0
   },
   {
     "ticker": "CRGY",
@@ -3568,7 +3568,7 @@
     "mcap_sort": 4.9176704,
     "fcf_yield": 10.95,
     "roe": 1.73,
-    "pe": 67.53333,
+    "pe": 63.312504,
     "pbr": 0.65287447,
     "revenue_growth": 55.9,
     "gross_margin": 65.0,
@@ -3581,7 +3581,7 @@
     "current_ratio": 0.668,
     "quick_ratio": 0.569,
     "debt_to_equity": 91.953,
-    "dividend_yield": 519.0
+    "dividend_yield": 474.0
   },
   {
     "ticker": "CRI",
@@ -3609,7 +3609,7 @@
     "current_ratio": 2.779,
     "quick_ratio": 1.481,
     "debt_to_equity": 111.817,
-    "dividend_yield": 309.0
+    "dividend_yield": 288.0
   },
   {
     "ticker": "CRK",
@@ -3624,7 +3624,7 @@
     "mcap_sort": 3.15634688,
     "fcf_yield": -28.04,
     "roe": 15.12,
-    "pe": 7.1192055,
+    "pe": 7.413793,
     "pbr": 1.2099043,
     "revenue_growth": -14.6,
     "gross_margin": 59.29,
@@ -3721,7 +3721,7 @@
     "current_ratio": 2.564,
     "quick_ratio": 2.098,
     "debt_to_equity": 87.624,
-    "dividend_yield": 530.0
+    "dividend_yield": 505.0
   },
   {
     "ticker": "CSW",
@@ -3749,7 +3749,7 @@
     "current_ratio": 2.353,
     "quick_ratio": 0.976,
     "debt_to_equity": 74.147,
-    "dividend_yield": 43.0
+    "dividend_yield": 42.0
   },
   {
     "ticker": "CTS",
@@ -3833,7 +3833,7 @@
     "current_ratio": 2.121,
     "quick_ratio": 2.086,
     "debt_to_equity": 26.225,
-    "dividend_yield": 228.0
+    "dividend_yield": 229.0
   },
   {
     "ticker": "CVBF",
@@ -3861,7 +3861,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 453.0
+    "dividend_yield": 445.0
   },
   {
     "ticker": "CVCO",
@@ -3917,7 +3917,7 @@
     "current_ratio": 1.732,
     "quick_ratio": 1.24,
     "debt_to_equity": 143.039,
-    "dividend_yield": 161.0
+    "dividend_yield": 155.0
   },
   {
     "ticker": "CVSA",
@@ -3973,7 +3973,7 @@
     "current_ratio": 1.466,
     "quick_ratio": 0.786,
     "debt_to_equity": 177.891,
-    "dividend_yield": 601.0
+    "dividend_yield": 577.0
   },
   {
     "ticker": "CWK",
@@ -4044,7 +4044,7 @@
     "mcap_sort": 3.062736384,
     "fcf_yield": -9.31,
     "roe": 7.61,
-    "pe": 21.94144,
+    "pe": 21.17826,
     "pbr": 1.6086525,
     "revenue_growth": 6.7,
     "gross_margin": 53.75,
@@ -4057,7 +4057,7 @@
     "current_ratio": 0.709,
     "quick_ratio": 0.447,
     "debt_to_equity": 86.405,
-    "dividend_yield": 271.0
+    "dividend_yield": 275.0
   },
   {
     "ticker": "CXM",
@@ -4100,7 +4100,7 @@
     "mcap_sort": 2.707389952,
     "fcf_yield": 2.91,
     "roe": 77.13,
-    "pe": 2.0470896,
+    "pe": 2.0673711,
     "pbr": 1.1884421,
     "revenue_growth": 28.2,
     "gross_margin": 22.18,
@@ -4169,7 +4169,7 @@
     "current_ratio": 1.13,
     "quick_ratio": 0.676,
     "debt_to_equity": 97.748,
-    "dividend_yield": 256.0
+    "dividend_yield": 214.0
   },
   {
     "ticker": "DAVE",
@@ -4184,7 +4184,7 @@
     "mcap_sort": 3.04423808,
     "fcf_yield": 8.79,
     "roe": 68.79,
-    "pe": 17.665924,
+    "pe": 17.369345,
     "pbr": 11.120146,
     "revenue_growth": 31.2,
     "gross_margin": 70.07,
@@ -4212,7 +4212,7 @@
     "mcap_sort": 1.731372544,
     "fcf_yield": 14.15,
     "roe": 7.72,
-    "pe": 25.269608,
+    "pe": 24.43128,
     "pbr": 1.8493936,
     "revenue_growth": 5.2,
     "gross_margin": 26.02,
@@ -4281,7 +4281,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 299.0
+    "dividend_yield": 295.0
   },
   {
     "ticker": "DEA",
@@ -4309,7 +4309,7 @@
     "current_ratio": 0.291,
     "quick_ratio": 0.234,
     "debt_to_equity": 124.501,
-    "dividend_yield": 877.0
+    "dividend_yield": 858.0
   },
   {
     "ticker": "DEI",
@@ -4337,7 +4337,7 @@
     "current_ratio": 0.868,
     "quick_ratio": 0.788,
     "debt_to_equity": 164.17,
-    "dividend_yield": 409.0
+    "dividend_yield": 397.0
   },
   {
     "ticker": "DFH",
@@ -4352,7 +4352,7 @@
     "mcap_sort": 0.5821408,
     "fcf_yield": -33.17,
     "roe": 6.64,
-    "pe": 7.654762,
+    "pe": 6.768421,
     "pbr": 0.4065246,
     "revenue_growth": 2.7,
     "gross_margin": 19.37,
@@ -4464,7 +4464,7 @@
     "mcap_sort": 0.99976544,
     "fcf_yield": 19.68,
     "roe": 11.58,
-    "pe": 13.041917,
+    "pe": 12.375,
     "pbr": 1.3934741,
     "revenue_growth": 2.5,
     "gross_margin": 52.05,
@@ -4477,7 +4477,7 @@
     "current_ratio": 1.071,
     "quick_ratio": 0.75,
     "debt_to_equity": 298.885,
-    "dividend_yield": 584.0
+    "dividend_yield": 551.0
   },
   {
     "ticker": "DMC",
@@ -4505,7 +4505,7 @@
     "current_ratio": 2.304,
     "quick_ratio": 0.813,
     "debt_to_equity": 32.506,
-    "dividend_yield": 470.0
+    "dividend_yield": 465.0
   },
   {
     "ticker": "DNOW",
@@ -4576,7 +4576,7 @@
     "mcap_sort": 2.876815104,
     "fcf_yield": 3.22,
     "roe": 10.56,
-    "pe": 17.296297,
+    "pe": 17.96154,
     "pbr": 1.8660096,
     "revenue_growth": 4.3,
     "gross_margin": 29.91,
@@ -4589,7 +4589,7 @@
     "current_ratio": 4.747,
     "quick_ratio": 4.222,
     "debt_to_equity": 77.199,
-    "dividend_yield": 447.0
+    "dividend_yield": 457.0
   },
   {
     "ticker": "DV",
@@ -4660,7 +4660,7 @@
     "mcap_sort": 2.491252224,
     "fcf_yield": 2.88,
     "roe": 18.59,
-    "pe": 26.53719,
+    "pe": 26.71381,
     "pbr": 4.3675194,
     "revenue_growth": 14.3,
     "gross_margin": 31.58,
@@ -4688,7 +4688,7 @@
     "mcap_sort": 9.12776192,
     "fcf_yield": 4.42,
     "roe": 134.66,
-    "pe": 19.375662,
+    "pe": 19.974546,
     "pbr": 23.021795,
     "revenue_growth": 9.4,
     "gross_margin": 18.97,
@@ -4729,7 +4729,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 324.0
+    "dividend_yield": 323.0
   },
   {
     "ticker": "ECG",
@@ -4772,7 +4772,7 @@
     "mcap_sort": 2.041145728,
     "fcf_yield": -7.67,
     "roe": 34.54,
-    "pe": 6.175505,
+    "pe": 6.230573,
     "pbr": 1.8991225,
     "revenue_growth": 18.3,
     "gross_margin": 100.0,
@@ -4800,7 +4800,7 @@
     "mcap_sort": 1.570884352,
     "fcf_yield": 0,
     "roe": 12.23,
-    "pe": 7.3836474,
+    "pe": 7.202454,
     "pbr": 0.86298144,
     "revenue_growth": 41.2,
     "gross_margin": 100.0,
@@ -4813,7 +4813,7 @@
     "current_ratio": 6.484,
     "quick_ratio": 6.47,
     "debt_to_equity": 951.702,
-    "dividend_yield": 1394.0
+    "dividend_yield": 1329.0
   },
   {
     "ticker": "EFOR",
@@ -4869,7 +4869,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 14.0
+    "dividend_yield": 10.0
   },
   {
     "ticker": "EIG",
@@ -4897,7 +4897,7 @@
     "current_ratio": 1.052,
     "quick_ratio": 0.537,
     "debt_to_equity": 16.344,
-    "dividend_yield": 344.0
+    "dividend_yield": 339.0
   },
   {
     "ticker": "EMN",
@@ -4912,7 +4912,7 @@
     "mcap_sort": 6.38514176,
     "fcf_yield": 6.52,
     "roe": 10.3,
-    "pe": 9.884955,
+    "pe": 9.937722,
     "pbr": 1.0174153,
     "revenue_growth": 8.3,
     "gross_margin": 20.34,
@@ -4925,7 +4925,7 @@
     "current_ratio": 1.575,
     "quick_ratio": 0.756,
     "debt_to_equity": 86.093,
-    "dividend_yield": 625.0
+    "dividend_yield": 609.0
   },
   {
     "ticker": "ENOV",
@@ -5009,7 +5009,7 @@
     "current_ratio": 2.241,
     "quick_ratio": 1.114,
     "debt_to_equity": 1251.685,
-    "dividend_yield": 449.0
+    "dividend_yield": 444.0
   },
   {
     "ticker": "ENVA",
@@ -5052,7 +5052,7 @@
     "mcap_sort": 1.744393216,
     "fcf_yield": 5.51,
     "roe": 20.23,
-    "pe": 19.76744,
+    "pe": 19.883041,
     "pbr": 3.8409398,
     "revenue_growth": 10.9,
     "gross_margin": 49.24,
@@ -5136,7 +5136,7 @@
     "mcap_sort": 6.402386944,
     "fcf_yield": 5.38,
     "roe": 6.25,
-    "pe": 23.379032,
+    "pe": 23.762295,
     "pbr": 1.4062576,
     "revenue_growth": 16.4,
     "gross_margin": 98.41,
@@ -5149,7 +5149,7 @@
     "current_ratio": 2.557,
     "quick_ratio": 2.351,
     "debt_to_equity": 64.979,
-    "dividend_yield": 471.0
+    "dividend_yield": 455.0
   },
   {
     "ticker": "ESE",
@@ -5205,7 +5205,7 @@
     "current_ratio": 2.782,
     "quick_ratio": 1.712,
     "debt_to_equity": 72.117,
-    "dividend_yield": 98.0
+    "dividend_yield": 101.0
   },
   {
     "ticker": "ETSY",
@@ -5248,7 +5248,7 @@
     "mcap_sort": 1.784082048,
     "fcf_yield": 10.18,
     "roe": 13.9,
-    "pe": 19.809212,
+    "pe": 19.178343,
     "pbr": 2.7522852,
     "revenue_growth": 23.8,
     "gross_margin": 53.05,
@@ -5261,7 +5261,7 @@
     "current_ratio": 1.663,
     "quick_ratio": 1.255,
     "debt_to_equity": 179.039,
-    "dividend_yield": 70.0
+    "dividend_yield": 66.0
   },
   {
     "ticker": "EXTR",
@@ -5276,7 +5276,7 @@
     "mcap_sort": 4.327987712,
     "fcf_yield": 3.35,
     "roe": 67.06,
-    "pe": 82.475006,
+    "pe": 76.72093,
     "pbr": 49.53454,
     "revenue_growth": 9.9,
     "gross_margin": 61.86,
@@ -5332,7 +5332,7 @@
     "mcap_sort": 1.393833984,
     "fcf_yield": -1.43,
     "roe": 15.02,
-    "pe": 10.870813,
+    "pe": 10.975845,
     "pbr": 1.1695063,
     "revenue_growth": 32.7,
     "gross_margin": 58.12,
@@ -5388,7 +5388,7 @@
     "mcap_sort": 2.196778752,
     "fcf_yield": 0,
     "roe": 11.93,
-    "pe": 9.870045,
+    "pe": 9.891832,
     "pbr": 1.1458013,
     "revenue_growth": 24.1,
     "gross_margin": 0.0,
@@ -5401,7 +5401,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 189.0
+    "dividend_yield": 187.0
   },
   {
     "ticker": "FBNC",
@@ -5429,7 +5429,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 176.0
+    "dividend_yield": 175.0
   },
   {
     "ticker": "FBP",
@@ -5457,7 +5457,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 475.0
+    "dividend_yield": 465.0
   },
   {
     "ticker": "FBRT",
@@ -5485,7 +5485,7 @@
     "current_ratio": 5.176,
     "quick_ratio": 4.521,
     "debt_to_equity": 273.325,
-    "dividend_yield": 1303.0
+    "dividend_yield": 1218.0
   },
   {
     "ticker": "FCF",
@@ -5500,7 +5500,7 @@
     "mcap_sort": 1.745668096,
     "fcf_yield": 0,
     "roe": 11.37,
-    "pe": 10.720239,
+    "pe": 10.594117,
     "pbr": 1.1715345,
     "revenue_growth": 2.7,
     "gross_margin": 0.0,
@@ -5513,7 +5513,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 320.0
+    "dividend_yield": 311.0
   },
   {
     "ticker": "FCPT",
@@ -5528,7 +5528,7 @@
     "mcap_sort": 2.51824256,
     "fcf_yield": 6.7,
     "roe": 7.5,
-    "pe": 21.420559,
+    "pe": 21.222221,
     "pbr": 1.5440582,
     "revenue_growth": 12.9,
     "gross_margin": 85.77,
@@ -5541,7 +5541,7 @@
     "current_ratio": 0.614,
     "quick_ratio": 0.598,
     "debt_to_equity": 96.516,
-    "dividend_yield": 676.0
+    "dividend_yield": 662.0
   },
   {
     "ticker": "FELE",
@@ -5569,7 +5569,7 @@
     "current_ratio": 2.328,
     "quick_ratio": 0.992,
     "debt_to_equity": 43.727,
-    "dividend_yield": 112.0
+    "dividend_yield": 110.0
   },
   {
     "ticker": "FFBC",
@@ -5597,7 +5597,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 391.0
+    "dividend_yield": 390.0
   },
   {
     "ticker": "FG",
@@ -5625,7 +5625,7 @@
     "current_ratio": 0.959,
     "quick_ratio": 0.085,
     "debt_to_equity": 57.156,
-    "dividend_yield": 539.0
+    "dividend_yield": 533.0
   },
   {
     "ticker": "FHB",
@@ -5653,7 +5653,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 496.0
+    "dividend_yield": 484.0
   },
   {
     "ticker": "FIBK",
@@ -5668,7 +5668,7 @@
     "mcap_sort": 2.897786112,
     "fcf_yield": 0,
     "roe": 9.54,
-    "pe": 9.78125,
+    "pe": 9.750778,
     "pbr": 0.9277373,
     "revenue_growth": -4.6,
     "gross_margin": 0.0,
@@ -5681,7 +5681,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 606.0
+    "dividend_yield": 601.0
   },
   {
     "ticker": "FIVN",
@@ -5721,7 +5721,7 @@
     "price": 34.32,
     "tradingview_symbol": "NASDAQ:FIZZ",
     "mcap_display": 3.21,
-    "mcap_sort": 3.212767488,
+    "mcap_sort": 3.212877312,
     "fcf_yield": 4.45,
     "roe": 34.18,
     "pe": 19.83815,
@@ -5752,7 +5752,7 @@
     "mcap_sort": 1.102823424,
     "fcf_yield": 29.17,
     "roe": 2.19,
-    "pe": 34.666664,
+    "pe": 28.888887,
     "pbr": 0.8391157,
     "revenue_growth": -4.7,
     "gross_margin": 48.35,
@@ -5765,7 +5765,7 @@
     "current_ratio": 1.268,
     "quick_ratio": 0.703,
     "debt_to_equity": 153.474,
-    "dividend_yield": 282.0
+    "dividend_yield": 231.0
   },
   {
     "ticker": "FMC",
@@ -5905,7 +5905,7 @@
     "current_ratio": 2.965,
     "quick_ratio": 1.281,
     "debt_to_equity": 28.636,
-    "dividend_yield": 49.0
+    "dividend_yield": 48.0
   },
   {
     "ticker": "FTDR",
@@ -5989,7 +5989,7 @@
     "current_ratio": 1.816,
     "quick_ratio": 0.911,
     "debt_to_equity": 100.906,
-    "dividend_yield": 214.0
+    "dividend_yield": 212.0
   },
   {
     "ticker": "FULT",
@@ -6017,7 +6017,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 402.0
+    "dividend_yield": 397.0
   },
   {
     "ticker": "FUN",
@@ -6073,7 +6073,7 @@
     "current_ratio": 3.388,
     "quick_ratio": 1.325,
     "debt_to_equity": 111.205,
-    "dividend_yield": 432.0
+    "dividend_yield": 410.0
   },
   {
     "ticker": "GEO",
@@ -6129,7 +6129,7 @@
     "current_ratio": 2.656,
     "quick_ratio": 1.513,
     "debt_to_equity": 362.875,
-    "dividend_yield": 104.0
+    "dividend_yield": 105.0
   },
   {
     "ticker": "GIII",
@@ -6157,7 +6157,7 @@
     "current_ratio": 2.165,
     "quick_ratio": 1.204,
     "debt_to_equity": 41.406,
-    "dividend_yield": 148.0
+    "dividend_yield": 152.0
   },
   {
     "ticker": "GNL",
@@ -6185,7 +6185,7 @@
     "current_ratio": 5.851,
     "quick_ratio": 3.875,
     "debt_to_equity": 177.89,
-    "dividend_yield": 1250.0
+    "dividend_yield": 1242.0
   },
   {
     "ticker": "GNW",
@@ -6297,7 +6297,7 @@
     "current_ratio": 1.322,
     "quick_ratio": 0.421,
     "debt_to_equity": 203.164,
-    "dividend_yield": 87.0
+    "dividend_yield": 84.0
   },
   {
     "ticker": "GPOR",
@@ -6312,7 +6312,7 @@
     "mcap_sort": 2.634962944,
     "fcf_yield": -4.8,
     "roe": 25.88,
-    "pe": 5.717038,
+    "pe": 5.7759542,
     "pbr": 1.3997391,
     "revenue_growth": 3.6,
     "gross_margin": 68.23,
@@ -6366,18 +6366,18 @@
     "tradingview_symbol": "NASDAQ:GSHD",
     "mcap_display": 1.37,
     "mcap_sort": 1.365198976,
-    "fcf_yield": 2.55,
+    "fcf_yield": 2.44,
     "roe": 0,
-    "pe": 28.721804,
+    "pe": 27.883213,
     "pbr": -8.089792,
-    "revenue_growth": 22.0,
-    "gross_margin": 49.79,
-    "operating_margin": 23.89,
-    "profit_margin": 8.24,
-    "revenue": 417500000,
-    "ebitda": 113040000,
+    "revenue_growth": 17.1,
+    "gross_margin": 49.82,
+    "operating_margin": 23.64,
+    "profit_margin": 8.23,
+    "revenue": 417737984,
+    "ebitda": 112058000,
     "operating_cashflow": 80820000,
-    "free_cashflow": 34834248,
+    "free_cashflow": 33255500,
     "current_ratio": 1.789,
     "quick_ratio": 1.479,
     "debt_to_equity": null,
@@ -6493,7 +6493,7 @@
     "current_ratio": 1.97,
     "quick_ratio": 1.516,
     "debt_to_equity": 94.602,
-    "dividend_yield": 724.0
+    "dividend_yield": 710.0
   },
   {
     "ticker": "GVA",
@@ -6521,7 +6521,7 @@
     "current_ratio": 1.114,
     "quick_ratio": 0.996,
     "debt_to_equity": 175.332,
-    "dividend_yield": 40.0
+    "dividend_yield": 38.0
   },
   {
     "ticker": "HAFC",
@@ -6549,7 +6549,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 409.0
+    "dividend_yield": 402.0
   },
   {
     "ticker": "HASI",
@@ -6577,7 +6577,7 @@
     "current_ratio": 3.811,
     "quick_ratio": 3.703,
     "debt_to_equity": 235.963,
-    "dividend_yield": 474.0
+    "dividend_yield": 454.0
   },
   {
     "ticker": "HAYW",
@@ -6620,7 +6620,7 @@
     "mcap_sort": 4.641831936,
     "fcf_yield": 1.67,
     "roe": 10.41,
-    "pe": 19.27851,
+    "pe": 20.025059,
     "pbr": 1.9848276,
     "revenue_growth": 55.0,
     "gross_margin": 30.45,
@@ -6633,7 +6633,7 @@
     "current_ratio": 4.203,
     "quick_ratio": 3.024,
     "debt_to_equity": 9.936,
-    "dividend_yield": 40.0
+    "dividend_yield": 36.0
   },
   {
     "ticker": "HCI",
@@ -6704,7 +6704,7 @@
     "mcap_sort": 1.347278464,
     "fcf_yield": 27.38,
     "roe": 13.45,
-    "pe": 6.046512,
+    "pe": 5.909091,
     "pbr": 0.7476994,
     "revenue_growth": 27.6,
     "gross_margin": 25.85,
@@ -6732,7 +6732,7 @@
     "mcap_sort": 0.975062336,
     "fcf_yield": 0,
     "roe": 7.79,
-    "pe": 11.955224,
+    "pe": 12.015,
     "pbr": 0.8996631,
     "revenue_growth": 31.8,
     "gross_margin": 0.0,
@@ -6745,7 +6745,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 418.0
+    "dividend_yield": 416.0
   },
   {
     "ticker": "HHH",
@@ -6760,7 +6760,7 @@
     "mcap_sort": 4.41480448,
     "fcf_yield": -19.01,
     "roe": 4.3,
-    "pe": 28.655039,
+    "pe": 28.110266,
     "pbr": 1.1019855,
     "revenue_growth": 63.1,
     "gross_margin": 47.98,
@@ -6801,7 +6801,7 @@
     "current_ratio": 1.214,
     "quick_ratio": 1.037,
     "debt_to_equity": 133.784,
-    "dividend_yield": 704.0
+    "dividend_yield": 689.0
   },
   {
     "ticker": "HLIT",
@@ -6816,7 +6816,7 @@
     "mcap_sort": 1.200219776,
     "fcf_yield": 4.22,
     "roe": 11.0,
-    "pe": 27.243902,
+    "pe": 25.976744,
     "pbr": 3.240499,
     "revenue_growth": 64.5,
     "gross_margin": 51.13,
@@ -6872,7 +6872,7 @@
     "mcap_sort": 1.888983808,
     "fcf_yield": 34.61,
     "roe": 12.4,
-    "pe": 10.892523,
+    "pe": 10.84186,
     "pbr": 1.3278267,
     "revenue_growth": 0.2,
     "gross_margin": 39.91,
@@ -6885,7 +6885,7 @@
     "current_ratio": 2.752,
     "quick_ratio": 0.24,
     "debt_to_equity": 118.604,
-    "dividend_yield": 314.0
+    "dividend_yield": 309.0
   },
   {
     "ticker": "HNI",
@@ -6913,7 +6913,7 @@
     "current_ratio": 1.33,
     "quick_ratio": 0.732,
     "debt_to_equity": 88.387,
-    "dividend_yield": 291.0
+    "dividend_yield": 277.0
   },
   {
     "ticker": "HOPE",
@@ -6941,7 +6941,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 527.0
+    "dividend_yield": 524.0
   },
   {
     "ticker": "HP",
@@ -6969,7 +6969,7 @@
     "current_ratio": 2.084,
     "quick_ratio": 1.455,
     "debt_to_equity": 91.112,
-    "dividend_yield": 300.0
+    "dividend_yield": 279.0
   },
   {
     "ticker": "HRMY",
@@ -7025,7 +7025,7 @@
     "current_ratio": 1.48,
     "quick_ratio": 1.27,
     "debt_to_equity": 3.179,
-    "dividend_yield": 54.0
+    "dividend_yield": 55.0
   },
   {
     "ticker": "HTH",
@@ -7053,7 +7053,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 285.0
+    "dividend_yield": 282.0
   },
   {
     "ticker": "HTLD",
@@ -7096,7 +7096,7 @@
     "mcap_sort": 2.69426688,
     "fcf_yield": -7.47,
     "roe": 5.63,
-    "pe": 21.696499,
+    "pe": 21.952755,
     "pbr": 1.223988,
     "revenue_growth": 4.0,
     "gross_margin": 56.78,
@@ -7109,7 +7109,7 @@
     "current_ratio": 1.896,
     "quick_ratio": 1.804,
     "debt_to_equity": 94.927,
-    "dividend_yield": 313.0
+    "dividend_yield": 316.0
   },
   {
     "ticker": "HUBG",
@@ -7124,7 +7124,7 @@
     "mcap_sort": 1.146016768,
     "fcf_yield": 5.16,
     "roe": 6.24,
-    "pe": 10.58757,
+    "pe": 10.770115,
     "pbr": 0.67349505,
     "revenue_growth": -5.3,
     "gross_margin": 11.38,
@@ -7137,7 +7137,7 @@
     "current_ratio": 1.474,
     "quick_ratio": 1.356,
     "debt_to_equity": 28.41,
-    "dividend_yield": 242.0
+    "dividend_yield": 267.0
   },
   {
     "ticker": "HURN",
@@ -7152,7 +7152,7 @@
     "mcap_sort": 2.841008384,
     "fcf_yield": 3.85,
     "roe": 25.45,
-    "pe": 26.67111,
+    "pe": 26.790178,
     "pbr": 6.774157,
     "revenue_growth": 11.6,
     "gross_margin": 32.57,
@@ -7180,7 +7180,7 @@
     "mcap_sort": 2.854126336,
     "fcf_yield": 2.88,
     "roe": 16.03,
-    "pe": 33.317963,
+    "pe": 32.997597,
     "pbr": 5.03466,
     "revenue_growth": 11.9,
     "gross_margin": 22.44,
@@ -7193,7 +7193,7 @@
     "current_ratio": 2.28,
     "quick_ratio": 1.395,
     "debt_to_equity": 43.233,
-    "dividend_yield": 56.0
+    "dividend_yield": 58.0
   },
   {
     "ticker": "HZO",
@@ -7277,7 +7277,7 @@
     "current_ratio": 3.121,
     "quick_ratio": 2.443,
     "debt_to_equity": 170.731,
-    "dividend_yield": 75.0
+    "dividend_yield": 77.0
   },
   {
     "ticker": "ICHR",
@@ -7361,7 +7361,7 @@
     "current_ratio": 1.488,
     "quick_ratio": 0.906,
     "debt_to_equity": 38.021,
-    "dividend_yield": 1729.0
+    "dividend_yield": 1692.0
   },
   {
     "ticker": "INDB",
@@ -7389,7 +7389,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 366.0
+    "dividend_yield": 363.0
   },
   {
     "ticker": "INGM",
@@ -7417,7 +7417,7 @@
     "current_ratio": 1.309,
     "quick_ratio": 0.819,
     "debt_to_equity": 99.21,
-    "dividend_yield": 128.0
+    "dividend_yield": 130.0
   },
   {
     "ticker": "INSP",
@@ -7432,7 +7432,7 @@
     "mcap_sort": 1.57083264,
     "fcf_yield": 4.86,
     "roe": 13.49,
-    "pe": 16.533537,
+    "pe": 15.95,
     "pbr": 1.874136,
     "revenue_growth": -7.9,
     "gross_margin": 86.18,
@@ -7460,7 +7460,7 @@
     "mcap_sort": 5.591791104,
     "fcf_yield": 2.97,
     "roe": 48.98,
-    "pe": 4.9260926,
+    "pe": 5.1781144,
     "pbr": 2.2887354,
     "revenue_growth": 147.2,
     "gross_margin": 74.46,
@@ -7473,7 +7473,7 @@
     "current_ratio": 6.691,
     "quick_ratio": 6.431,
     "debt_to_equity": 29.882,
-    "dividend_yield": 1262.0
+    "dividend_yield": 1132.0
   },
   {
     "ticker": "INVA",
@@ -7516,7 +7516,7 @@
     "mcap_sort": 1.508020992,
     "fcf_yield": 7.14,
     "roe": 4.51,
-    "pe": 30.295776,
+    "pe": 30.728573,
     "pbr": 1.3493507,
     "revenue_growth": 10.4,
     "gross_margin": 33.56,
@@ -7557,7 +7557,7 @@
     "current_ratio": 2.945,
     "quick_ratio": 1.844,
     "debt_to_equity": 3.427,
-    "dividend_yield": 249.0
+    "dividend_yield": 248.0
   },
   {
     "ticker": "IPAR",
@@ -7572,7 +7572,7 @@
     "mcap_sort": 3.98967552,
     "fcf_yield": 4.99,
     "roe": 19.03,
-    "pe": 23.45951,
+    "pe": 24.521654,
     "pbr": 4.5415435,
     "revenue_growth": 0,
     "gross_margin": 58.79,
@@ -7585,7 +7585,7 @@
     "current_ratio": 3.334,
     "quick_ratio": 1.989,
     "debt_to_equity": 19.24,
-    "dividend_yield": 244.0
+    "dividend_yield": 257.0
   },
   {
     "ticker": "IRDM",
@@ -7656,7 +7656,7 @@
     "mcap_sort": 4.396569088,
     "fcf_yield": 7.55,
     "roe": 16.39,
-    "pe": 16.038399,
+    "pe": 16.246353,
     "pbr": 2.5872393,
     "revenue_growth": 3.0,
     "gross_margin": 40.66,
@@ -7697,7 +7697,7 @@
     "current_ratio": 1.258,
     "quick_ratio": 1.258,
     "debt_to_equity": 58.557,
-    "dividend_yield": 333.0
+    "dividend_yield": 325.0
   },
   {
     "ticker": "JBGS",
@@ -7725,7 +7725,7 @@
     "current_ratio": 1.358,
     "quick_ratio": 0.959,
     "debt_to_equity": 177.69,
-    "dividend_yield": 582.0
+    "dividend_yield": 557.0
   },
   {
     "ticker": "JBLU",
@@ -7781,7 +7781,7 @@
     "current_ratio": 1.961,
     "quick_ratio": 0.527,
     "debt_to_equity": 40.114,
-    "dividend_yield": 162.0
+    "dividend_yield": 165.0
   },
   {
     "ticker": "JBTM",
@@ -7796,7 +7796,7 @@
     "mcap_sort": 6.716230656,
     "fcf_yield": 4.57,
     "roe": 4.46,
-    "pe": 34.970745,
+    "pe": 35.157757,
     "pbr": 1.5430384,
     "revenue_growth": -0.7,
     "gross_margin": 35.46,
@@ -7809,7 +7809,7 @@
     "current_ratio": 1.288,
     "quick_ratio": 0.563,
     "debt_to_equity": 38.248,
-    "dividend_yield": 31.0
+    "dividend_yield": 30.0
   },
   {
     "ticker": "JJSF",
@@ -7824,7 +7824,7 @@
     "mcap_sort": 1.70544256,
     "fcf_yield": 5.2,
     "roe": 7.61,
-    "pe": 24.254642,
+    "pe": 24.190477,
     "pbr": 1.8702064,
     "revenue_growth": -1.0,
     "gross_margin": 31.61,
@@ -7837,7 +7837,7 @@
     "current_ratio": 2.292,
     "quick_ratio": 1.394,
     "debt_to_equity": 17.575,
-    "dividend_yield": 351.0
+    "dividend_yield": 350.0
   },
   {
     "ticker": "JOE",
@@ -7865,7 +7865,7 @@
     "current_ratio": 3.641,
     "quick_ratio": 3.213,
     "debt_to_equity": 70.18,
-    "dividend_yield": 118.0
+    "dividend_yield": 114.0
   },
   {
     "ticker": "JXN",
@@ -7893,7 +7893,7 @@
     "current_ratio": 1.758,
     "quick_ratio": 0.231,
     "debt_to_equity": 64.016,
-    "dividend_yield": 336.0
+    "dividend_yield": 317.0
   },
   {
     "ticker": "KAI",
@@ -7908,7 +7908,7 @@
     "mcap_sort": 3.252761344,
     "fcf_yield": 3.82,
     "roe": 11.74,
-    "pe": 27.793139,
+    "pe": 27.737158,
     "pbr": 3.0924256,
     "revenue_growth": 15.3,
     "gross_margin": 44.76,
@@ -7921,7 +7921,7 @@
     "current_ratio": 2.491,
     "quick_ratio": 1.385,
     "debt_to_equity": 42.814,
-    "dividend_yield": 53.0
+    "dividend_yield": 52.0
   },
   {
     "ticker": "KALU",
@@ -7949,7 +7949,7 @@
     "current_ratio": 2.627,
     "quick_ratio": 1.175,
     "debt_to_equity": 109.431,
-    "dividend_yield": 297.0
+    "dividend_yield": 292.0
   },
   {
     "ticker": "KFY",
@@ -7977,7 +7977,7 @@
     "current_ratio": 1.565,
     "quick_ratio": 1.409,
     "debt_to_equity": 55.609,
-    "dividend_yield": 326.0
+    "dividend_yield": 319.0
   },
   {
     "ticker": "KGS",
@@ -7992,7 +7992,7 @@
     "mcap_sort": 4.73838336,
     "fcf_yield": -2.09,
     "roe": 9.63,
-    "pe": 27.333334,
+    "pe": 26.86207,
     "pbr": 2.1552083,
     "revenue_growth": 24.5,
     "gross_margin": 63.98,
@@ -8005,7 +8005,7 @@
     "current_ratio": 1.312,
     "quick_ratio": 0.979,
     "debt_to_equity": 129.159,
-    "dividend_yield": 440.0
+    "dividend_yield": 424.0
   },
   {
     "ticker": "KLIC",
@@ -8033,7 +8033,7 @@
     "current_ratio": 3.37,
     "quick_ratio": 2.593,
     "debt_to_equity": 3.924,
-    "dividend_yield": 131.0
+    "dividend_yield": 146.0
   },
   {
     "ticker": "KMPR",
@@ -8061,7 +8061,7 @@
     "current_ratio": 0.892,
     "quick_ratio": 0.855,
     "debt_to_equity": 64.546,
-    "dividend_yield": 470.0
+    "dividend_yield": 428.0
   },
   {
     "ticker": "KMT",
@@ -8089,7 +8089,7 @@
     "current_ratio": 3.447,
     "quick_ratio": 0.961,
     "debt_to_equity": 63.122,
-    "dividend_yield": 329.0
+    "dividend_yield": 316.0
   },
   {
     "ticker": "KMX",
@@ -8104,7 +8104,7 @@
     "mcap_sort": 8.540262912,
     "fcf_yield": -0.43,
     "roe": 5.03,
-    "pe": 28.72038,
+    "pe": 28.055553,
     "pbr": 1.364281,
     "revenue_growth": 14.3,
     "gross_margin": 11.55,
@@ -8132,7 +8132,7 @@
     "mcap_sort": 2.88390272,
     "fcf_yield": 1.77,
     "roe": 9.86,
-    "pe": 40.04706,
+    "pe": 39.12644,
     "pbr": 4.249158,
     "revenue_growth": 20.3,
     "gross_margin": 45.02,
@@ -8160,7 +8160,7 @@
     "mcap_sort": 10.18575872,
     "fcf_yield": 0.48,
     "roe": 21.38,
-    "pe": 19.07742,
+    "pe": 19.016077,
     "pbr": -3.5112507,
     "revenue_growth": 22.7,
     "gross_margin": 41.27,
@@ -8173,7 +8173,7 @@
     "current_ratio": 0.642,
     "quick_ratio": 0.231,
     "debt_to_equity": 139.27,
-    "dividend_yield": 565.0
+    "dividend_yield": 548.0
   },
   {
     "ticker": "KOP",
@@ -8201,7 +8201,7 @@
     "current_ratio": 2.372,
     "quick_ratio": 0.873,
     "debt_to_equity": 246.385,
-    "dividend_yield": 117.0
+    "dividend_yield": 116.0
   },
   {
     "ticker": "KRMN",
@@ -8216,7 +8216,7 @@
     "mcap_sort": 5.034955776,
     "fcf_yield": -0.68,
     "roe": 12.44,
-    "pe": 97.41026,
+    "pe": 86.34091,
     "pbr": 11.398141,
     "revenue_growth": 65.6,
     "gross_margin": 42.11,
@@ -8244,7 +8244,7 @@
     "mcap_sort": 2.439011584,
     "fcf_yield": 19.31,
     "roe": 12.43,
-    "pe": 4.984127,
+    "pe": 5.1717644,
     "pbr": 0.55754256,
     "revenue_growth": 1.8,
     "gross_margin": 40.33,
@@ -8257,7 +8257,7 @@
     "current_ratio": 1.502,
     "quick_ratio": 0.212,
     "debt_to_equity": 144.79,
-    "dividend_yield": 223.0
+    "dividend_yield": 227.0
   },
   {
     "ticker": "KTB",
@@ -8285,7 +8285,7 @@
     "current_ratio": 1.694,
     "quick_ratio": 0.441,
     "debt_to_equity": 225.081,
-    "dividend_yield": 300.0
+    "dividend_yield": 306.0
   },
   {
     "ticker": "KWR",
@@ -8313,7 +8313,7 @@
     "current_ratio": 2.465,
     "quick_ratio": 1.541,
     "debt_to_equity": 66.32,
-    "dividend_yield": 151.0
+    "dividend_yield": 150.0
   },
   {
     "ticker": "LAUR",
@@ -8369,7 +8369,7 @@
     "current_ratio": 4.24,
     "quick_ratio": 3.891,
     "debt_to_equity": 219.062,
-    "dividend_yield": 584.0
+    "dividend_yield": 579.0
   },
   {
     "ticker": "LBRT",
@@ -8397,7 +8397,7 @@
     "current_ratio": 1.305,
     "quick_ratio": 1.022,
     "debt_to_equity": 83.487,
-    "dividend_yield": 305.0
+    "dividend_yield": 273.0
   },
   {
     "ticker": "LCII",
@@ -8425,7 +8425,7 @@
     "current_ratio": 2.819,
     "quick_ratio": 1.239,
     "debt_to_equity": 78.163,
-    "dividend_yield": 487.0
+    "dividend_yield": 473.0
   },
   {
     "ticker": "LEU",
@@ -8593,7 +8593,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 398.0
+    "dividend_yield": 399.0
   },
   {
     "ticker": "LKQ",
@@ -8621,7 +8621,7 @@
     "current_ratio": 1.749,
     "quick_ratio": 0.554,
     "debt_to_equity": 80.374,
-    "dividend_yield": 672.0
+    "dividend_yield": 623.0
   },
   {
     "ticker": "LMAT",
@@ -8636,7 +8636,7 @@
     "mcap_sort": 1.748327552,
     "fcf_yield": 2.56,
     "roe": 15.62,
-    "pe": 27.785456,
+    "pe": 28.195574,
     "pbr": 4.0456405,
     "revenue_growth": 11.3,
     "gross_margin": 71.04,
@@ -8649,7 +8649,7 @@
     "current_ratio": 14.602,
     "quick_ratio": 12.293,
     "debt_to_equity": 43.702,
-    "dividend_yield": 128.0
+    "dividend_yield": 131.0
   },
   {
     "ticker": "LNC",
@@ -8677,7 +8677,7 @@
     "current_ratio": 2.209,
     "quick_ratio": 1.188,
     "debt_to_equity": 68.336,
-    "dividend_yield": 476.0
+    "dividend_yield": 455.0
   },
   {
     "ticker": "LNN",
@@ -8705,7 +8705,7 @@
     "current_ratio": 3.148,
     "quick_ratio": 2.009,
     "debt_to_equity": 27.151,
-    "dividend_yield": 169.0
+    "dividend_yield": 160.0
   },
   {
     "ticker": "LOAR",
@@ -8748,7 +8748,7 @@
     "mcap_sort": 2.152030464,
     "fcf_yield": 1.58,
     "roe": 38.78,
-    "pe": 4.4603744,
+    "pe": 4.21633,
     "pbr": 1.5252277,
     "revenue_growth": 83.1,
     "gross_margin": 76.61,
@@ -8761,7 +8761,7 @@
     "current_ratio": 8.195,
     "quick_ratio": 7.195,
     "debt_to_equity": 42.81,
-    "dividend_yield": 833.0
+    "dividend_yield": 789.0
   },
   {
     "ticker": "LQDA",
@@ -8804,7 +8804,7 @@
     "mcap_sort": 1.08193152,
     "fcf_yield": 3.59,
     "roe": 16.49,
-    "pe": 29.715519,
+    "pe": 30.236843,
     "pbr": 4.342951,
     "revenue_growth": -9.9,
     "gross_margin": 49.75,
@@ -8832,7 +8832,7 @@
     "mcap_sort": 3.461040896,
     "fcf_yield": 9.38,
     "roe": 20.9,
-    "pe": 11.153116,
+    "pe": 11.353103,
     "pbr": 2.040103,
     "revenue_growth": 3.0,
     "gross_margin": 37.46,
@@ -8860,7 +8860,7 @@
     "mcap_sort": 2.535367936,
     "fcf_yield": 8.16,
     "roe": 36.96,
-    "pe": 4.685358,
+    "pe": 4.562184,
     "pbr": 1.5130278,
     "revenue_growth": 69.2,
     "gross_margin": 56.91,
@@ -8873,7 +8873,7 @@
     "current_ratio": 29.032,
     "quick_ratio": 27.699,
     "debt_to_equity": 57.816,
-    "dividend_yield": 531.0
+    "dividend_yield": 505.0
   },
   {
     "ticker": "LTH",
@@ -8957,7 +8957,7 @@
     "current_ratio": 1.455,
     "quick_ratio": 0.677,
     "debt_to_equity": 219.001,
-    "dividend_yield": 300.0
+    "dividend_yield": 303.0
   },
   {
     "ticker": "LYFT",
@@ -8972,7 +8972,7 @@
     "mcap_sort": 6.12947712,
     "fcf_yield": 15.94,
     "roe": 158.13,
-    "pe": 2.5828023,
+    "pe": 2.4065282,
     "pbr": 2.0633507,
     "revenue_growth": 8.1,
     "gross_margin": 40.02,
@@ -9028,7 +9028,7 @@
     "mcap_sort": 0.869703296,
     "fcf_yield": 19.79,
     "roe": 6.93,
-    "pe": 14.044024,
+    "pe": 12.907515,
     "pbr": 0.875755,
     "revenue_growth": 0.7,
     "gross_margin": 45.32,
@@ -9041,7 +9041,7 @@
     "current_ratio": 1.616,
     "quick_ratio": 0.949,
     "debt_to_equity": 53.027,
-    "dividend_yield": 468.0
+    "dividend_yield": 484.0
   },
   {
     "ticker": "MAC",
@@ -9069,7 +9069,7 @@
     "current_ratio": 0.355,
     "quick_ratio": 0.325,
     "debt_to_equity": 186.752,
-    "dividend_yield": 292.0
+    "dividend_yield": 297.0
   },
   {
     "ticker": "MAN",
@@ -9097,7 +9097,7 @@
     "current_ratio": 1.052,
     "quick_ratio": 1.008,
     "debt_to_equity": 68.317,
-    "dividend_yield": 322.0
+    "dividend_yield": 326.0
   },
   {
     "ticker": "MARA",
@@ -9153,7 +9153,7 @@
     "current_ratio": 1.932,
     "quick_ratio": 0.969,
     "debt_to_equity": 143.389,
-    "dividend_yield": 537.0
+    "dividend_yield": 548.0
   },
   {
     "ticker": "MATX",
@@ -9181,7 +9181,7 @@
     "current_ratio": 1.101,
     "quick_ratio": 0.945,
     "debt_to_equity": 23.864,
-    "dividend_yield": 78.0
+    "dividend_yield": 77.0
   },
   {
     "ticker": "MBC",
@@ -9237,7 +9237,7 @@
     "current_ratio": 1.929,
     "quick_ratio": 1.792,
     "debt_to_equity": 20.902,
-    "dividend_yield": 98.0
+    "dividend_yield": 94.0
   },
   {
     "ticker": "MBIN",
@@ -9280,7 +9280,7 @@
     "mcap_sort": 3.351386112,
     "fcf_yield": 0,
     "roe": 40.66,
-    "pe": 15.5945015,
+    "pe": 15.488054,
     "pbr": 6.2801,
     "revenue_growth": 19.2,
     "gross_margin": 92.41,
@@ -9293,7 +9293,7 @@
     "current_ratio": 0.75,
     "quick_ratio": 0.747,
     "debt_to_equity": 38.047,
-    "dividend_yield": 571.0
+    "dividend_yield": 573.0
   },
   {
     "ticker": "MCRI",
@@ -9308,7 +9308,7 @@
     "mcap_sort": 1.85169024,
     "fcf_yield": 6.67,
     "roe": 20.4,
-    "pe": 16.508648,
+    "pe": 16.639462,
     "pbr": 3.2516258,
     "revenue_growth": 2.4,
     "gross_margin": 67.98,
@@ -9321,35 +9321,7 @@
     "current_ratio": 1.167,
     "quick_ratio": 1.05,
     "debt_to_equity": 2.212,
-    "dividend_yield": 113.0
-  },
-  {
-    "ticker": "MCY",
-    "name": "Mercury General Corporation",
-    "country": "US",
-    "currency": "USD",
-    "sector": "Financial Services",
-    "industry": "Insurance - Property & Casualty",
-    "price": 73.24,
-    "tradingview_symbol": "NYSE:MCY",
-    "mcap_display": 4.06,
-    "mcap_sort": 4.05666304,
-    "fcf_yield": 25.52,
-    "roe": 25.52,
-    "pe": 6.308355,
-    "pbr": 1.4463731,
-    "revenue_growth": -12.8,
-    "gross_margin": 21.8,
-    "operating_margin": 13.33,
-    "profit_margin": 10.48,
-    "revenue": 6136005120,
-    "ebitda": 900864000,
-    "operating_cashflow": 1218557952,
-    "free_cashflow": 1035238400,
-    "current_ratio": 0.859,
-    "quick_ratio": 0.817,
-    "debt_to_equity": 20.927,
-    "dividend_yield": 170.0
+    "dividend_yield": 114.0
   },
   {
     "ticker": "MD",
@@ -9364,7 +9336,7 @@
     "mcap_sort": 2.217960704,
     "fcf_yield": 6.37,
     "roe": 17.25,
-    "pe": 15.51366,
+    "pe": 15.429347,
     "pbr": 2.5448189,
     "revenue_growth": 1.7,
     "gross_margin": 26.12,
@@ -9405,7 +9377,7 @@
     "current_ratio": 0.883,
     "quick_ratio": 0.304,
     "debt_to_equity": 87.342,
-    "dividend_yield": 320.0
+    "dividend_yield": 306.0
   },
   {
     "ticker": "MFP",
@@ -9461,7 +9433,7 @@
     "current_ratio": 1.094,
     "quick_ratio": 0.521,
     "debt_to_equity": 63.022,
-    "dividend_yield": 272.0
+    "dividend_yield": 268.0
   },
   {
     "ticker": "MGRC",
@@ -9489,7 +9461,7 @@
     "current_ratio": 1.863,
     "quick_ratio": 1.21,
     "debt_to_equity": 48.373,
-    "dividend_yield": 162.0
+    "dividend_yield": 160.0
   },
   {
     "ticker": "MGY",
@@ -9517,7 +9489,7 @@
     "current_ratio": 0.511,
     "quick_ratio": 0.498,
     "debt_to_equity": 45.562,
-    "dividend_yield": 329.0
+    "dividend_yield": 306.0
   },
   {
     "ticker": "MHK",
@@ -9532,7 +9504,7 @@
     "mcap_sort": 7.879409152,
     "fcf_yield": 13.27,
     "roe": 6.23,
-    "pe": 15.927143,
+    "pe": 16.07829,
     "pbr": 0.95504504,
     "revenue_growth": 1.0,
     "gross_margin": 25.77,
@@ -9644,8 +9616,8 @@
     "mcap_sort": 0.94324512,
     "fcf_yield": 14.94,
     "roe": 7.22,
-    "pe": 10.080882,
-    "pbr": 0.7217309,
+    "pe": 9.587413,
+    "pbr": 0.6953038,
     "revenue_growth": -1.6,
     "gross_margin": 39.4,
     "operating_margin": 5.8,
@@ -9657,7 +9629,7 @@
     "current_ratio": 1.61,
     "quick_ratio": 0.721,
     "debt_to_equity": 131.471,
-    "dividend_yield": 577.0
+    "dividend_yield": 547.0
   },
   {
     "ticker": "MMI",
@@ -9685,7 +9657,7 @@
     "current_ratio": 2.791,
     "quick_ratio": 2.496,
     "debt_to_equity": 12.599,
-    "dividend_yield": 234.0
+    "dividend_yield": 230.0
   },
   {
     "ticker": "MMSI",
@@ -9741,7 +9713,7 @@
     "current_ratio": 2.856,
     "quick_ratio": 2.49,
     "debt_to_equity": 200.333,
-    "dividend_yield": 1818.0
+    "dividend_yield": 1731.0
   },
   {
     "ticker": "MRCY",
@@ -9797,7 +9769,7 @@
     "current_ratio": 61.426,
     "quick_ratio": 0.401,
     "debt_to_equity": 57.274,
-    "dividend_yield": 1425.0
+    "dividend_yield": 1368.0
   },
   {
     "ticker": "MRTN",
@@ -9809,7 +9781,7 @@
     "price": 11.71,
     "tradingview_symbol": "NASDAQ:MRTN",
     "mcap_display": 0.96,
-    "mcap_sort": 0.955408768,
+    "mcap_sort": 0.956258176,
     "fcf_yield": 0.52,
     "roe": 1.74,
     "pe": 73.1875,
@@ -9825,7 +9797,7 @@
     "current_ratio": 2.212,
     "quick_ratio": 1.961,
     "debt_to_equity": 0.038,
-    "dividend_yield": 207.0
+    "dividend_yield": 205.0
   },
   {
     "ticker": "MSEX",
@@ -9840,7 +9812,7 @@
     "mcap_sort": 1.06647968,
     "fcf_yield": -3.73,
     "roe": 10.07,
-    "pe": 20.272728,
+    "pe": 20.126354,
     "pbr": 1.9473941,
     "revenue_growth": 11.3,
     "gross_margin": 54.46,
@@ -9853,7 +9825,7 @@
     "current_ratio": 0.507,
     "quick_ratio": 0.345,
     "debt_to_equity": 79.835,
-    "dividend_yield": 256.0
+    "dividend_yield": 262.0
   },
   {
     "ticker": "MSGK",
@@ -9937,7 +9909,7 @@
     "current_ratio": 1.793,
     "quick_ratio": 1.637,
     "debt_to_equity": null,
-    "dividend_yield": 192.0
+    "dividend_yield": 185.0
   },
   {
     "ticker": "MTH",
@@ -9965,7 +9937,7 @@
     "current_ratio": 14.326,
     "quick_ratio": 1.994,
     "debt_to_equity": 37.853,
-    "dividend_yield": 332.0
+    "dividend_yield": 341.0
   },
   {
     "ticker": "MTRN",
@@ -10064,7 +10036,7 @@
     "mcap_sort": 3.474496256,
     "fcf_yield": 4.22,
     "roe": 20.8,
-    "pe": 15.843972,
+    "pe": 15.732395,
     "pbr": 3.0152519,
     "revenue_growth": -1.1,
     "gross_margin": 38.14,
@@ -10077,7 +10049,7 @@
     "current_ratio": 4.453,
     "quick_ratio": 2.821,
     "debt_to_equity": 42.08,
-    "dividend_yield": 145.0
+    "dividend_yield": 143.0
   },
   {
     "ticker": "MXL",
@@ -10176,7 +10148,7 @@
     "mcap_sort": 3.738400512,
     "fcf_yield": 13.58,
     "roe": 60.18,
-    "pe": 14.242254,
+    "pe": 14.404559,
     "pbr": 6.624738,
     "revenue_growth": -2.0,
     "gross_margin": 25.75,
@@ -10217,7 +10189,7 @@
     "current_ratio": 7.69,
     "quick_ratio": 7.463,
     "debt_to_equity": 1777.454,
-    "dividend_yield": 1179.0
+    "dividend_yield": 1026.0
   },
   {
     "ticker": "NBHC",
@@ -10245,7 +10217,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 437.0
+    "dividend_yield": 428.0
   },
   {
     "ticker": "NBTB",
@@ -10301,7 +10273,7 @@
     "current_ratio": 1.762,
     "quick_ratio": 1.399,
     "debt_to_equity": 44.485,
-    "dividend_yield": 507.0
+    "dividend_yield": 478.0
   },
   {
     "ticker": "NEO",
@@ -10413,7 +10385,7 @@
     "current_ratio": 1.479,
     "quick_ratio": 1.236,
     "debt_to_equity": 45.824,
-    "dividend_yield": 147.0
+    "dividend_yield": 144.0
   },
   {
     "ticker": "NHI",
@@ -10441,7 +10413,7 @@
     "current_ratio": 4.183,
     "quick_ratio": 1.435,
     "debt_to_equity": 49.548,
-    "dividend_yield": 604.0
+    "dividend_yield": 573.0
   },
   {
     "ticker": "NIC",
@@ -10469,7 +10441,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 101.0
+    "dividend_yield": 99.0
   },
   {
     "ticker": "NMIH",
@@ -10525,7 +10497,7 @@
     "current_ratio": 0.585,
     "quick_ratio": 0.535,
     "debt_to_equity": 143.49,
-    "dividend_yield": 918.0
+    "dividend_yield": 871.0
   },
   {
     "ticker": "NPK",
@@ -10540,7 +10512,7 @@
     "mcap_sort": 1.133029632,
     "fcf_yield": 2.28,
     "roe": 14.16,
-    "pe": 20.323944,
+    "pe": 19.816479,
     "pbr": 2.6245472,
     "revenue_growth": 25.0,
     "gross_margin": 18.74,
@@ -10553,7 +10525,7 @@
     "current_ratio": 4.765,
     "quick_ratio": 0.879,
     "debt_to_equity": 2.124,
-    "dividend_yield": 65.0
+    "dividend_yield": 63.0
   },
   {
     "ticker": "NPO",
@@ -10581,7 +10553,7 @@
     "current_ratio": 2.116,
     "quick_ratio": 1.129,
     "debt_to_equity": 32.809,
-    "dividend_yield": 47.0
+    "dividend_yield": 48.0
   },
   {
     "ticker": "NSIT",
@@ -10596,7 +10568,7 @@
     "mcap_sort": 4.976142848,
     "fcf_yield": 7.43,
     "roe": 11.54,
-    "pe": 30.143106,
+    "pe": 29.424192,
     "pbr": 3.1943777,
     "revenue_growth": 21.8,
     "gross_margin": 22.02,
@@ -10637,7 +10609,7 @@
     "current_ratio": 1.112,
     "quick_ratio": 0.963,
     "debt_to_equity": 1079.545,
-    "dividend_yield": 538.0
+    "dividend_yield": 557.0
   },
   {
     "ticker": "NSSC",
@@ -10652,7 +10624,7 @@
     "mcap_sort": 1.13457472,
     "fcf_yield": 3.63,
     "roe": 23.44,
-    "pe": 25.788616,
+    "pe": 25.580645,
     "pbr": 5.7245984,
     "revenue_growth": 1.7,
     "gross_margin": 59.5,
@@ -10665,7 +10637,7 @@
     "current_ratio": 7.226,
     "quick_ratio": 5.877,
     "debt_to_equity": 2.595,
-    "dividend_yield": 221.0
+    "dividend_yield": 214.0
   },
   {
     "ticker": "NTCT",
@@ -10721,7 +10693,7 @@
     "current_ratio": 4.714,
     "quick_ratio": 3.068,
     "debt_to_equity": 59.904,
-    "dividend_yield": 482.0
+    "dividend_yield": 465.0
   },
   {
     "ticker": "NWBI",
@@ -10749,7 +10721,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 630.0
+    "dividend_yield": 624.0
   },
   {
     "ticker": "NWL",
@@ -10777,7 +10749,7 @@
     "current_ratio": 1.271,
     "quick_ratio": 0.466,
     "debt_to_equity": 231.049,
-    "dividend_yield": 537.0
+    "dividend_yield": 515.0
   },
   {
     "ticker": "NWN",
@@ -10805,7 +10777,7 @@
     "current_ratio": 0.817,
     "quick_ratio": 0.189,
     "debt_to_equity": 189.345,
-    "dividend_yield": 416.0
+    "dividend_yield": 411.0
   },
   {
     "ticker": "NX",
@@ -10833,7 +10805,7 @@
     "current_ratio": 2.195,
     "quick_ratio": 1.137,
     "debt_to_equity": 107.622,
-    "dividend_yield": 202.0
+    "dividend_yield": 206.0
   },
   {
     "ticker": "NXRT",
@@ -10861,7 +10833,7 @@
     "current_ratio": 2.371,
     "quick_ratio": 0.754,
     "debt_to_equity": 695.236,
-    "dividend_yield": 1387.0
+    "dividend_yield": 1260.0
   },
   {
     "ticker": "OFG",
@@ -10889,7 +10861,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 377.0
+    "dividend_yield": 369.0
   },
   {
     "ticker": "OGN",
@@ -11001,7 +10973,7 @@
     "current_ratio": 1.454,
     "quick_ratio": 0.819,
     "debt_to_equity": 197.83,
-    "dividend_yield": 569.0
+    "dividend_yield": 546.0
   },
   {
     "ticker": "OMCL",
@@ -11113,7 +11085,7 @@
     "current_ratio": 2.218,
     "quick_ratio": 1.149,
     "debt_to_equity": 13.886,
-    "dividend_yield": 81.0
+    "dividend_yield": 82.0
   },
   {
     "ticker": "OTTR",
@@ -11141,7 +11113,7 @@
     "current_ratio": 1.373,
     "quick_ratio": 0.693,
     "debt_to_equity": 64.92,
-    "dividend_yield": 324.0
+    "dividend_yield": 315.0
   },
   {
     "ticker": "OUT",
@@ -11156,7 +11128,7 @@
     "mcap_sort": 6.100673024,
     "fcf_yield": 3.67,
     "roe": 36.53,
-    "pe": 23.557823,
+    "pe": 23.39865,
     "pbr": 8.646691,
     "revenue_growth": 9.3,
     "gross_margin": 51.86,
@@ -11169,7 +11141,7 @@
     "current_ratio": 0.722,
     "quick_ratio": 0.665,
     "debt_to_equity": 565.372,
-    "dividend_yield": 407.0
+    "dividend_yield": 381.0
   },
   {
     "ticker": "PAHC",
@@ -11197,7 +11169,7 @@
     "current_ratio": 3.195,
     "quick_ratio": 1.044,
     "debt_to_equity": 189.984,
-    "dividend_yield": 144.0
+    "dividend_yield": 135.0
   },
   {
     "ticker": "PARR",
@@ -11240,7 +11212,7 @@
     "mcap_sort": 11.058742272,
     "fcf_yield": 5.5,
     "roe": 42.22,
-    "pe": 23.476099,
+    "pe": 23.078947,
     "pbr": 15.125346,
     "revenue_growth": 10.2,
     "gross_margin": 88.39,
@@ -11253,7 +11225,7 @@
     "current_ratio": 1.06,
     "quick_ratio": 0.063,
     "debt_to_equity": 116.429,
-    "dividend_yield": 63.0
+    "dividend_yield": 61.0
   },
   {
     "ticker": "PAYO",
@@ -11309,7 +11281,7 @@
     "current_ratio": 2.514,
     "quick_ratio": 0.745,
     "debt_to_equity": 140.961,
-    "dividend_yield": 269.0
+    "dividend_yield": 262.0
   },
   {
     "ticker": "PBH",
@@ -11352,7 +11324,7 @@
     "mcap_sort": 2.059073408,
     "fcf_yield": 17.85,
     "roe": 0,
-    "pe": 11.684615,
+    "pe": 11.33582,
     "pbr": -2.4711242,
     "revenue_growth": -0.8,
     "gross_margin": 54.34,
@@ -11365,7 +11337,7 @@
     "current_ratio": 0.698,
     "quick_ratio": 0.606,
     "debt_to_equity": null,
-    "dividend_yield": 275.0
+    "dividend_yield": 263.0
   },
   {
     "ticker": "PDFS",
@@ -11449,7 +11421,7 @@
     "current_ratio": 2.104,
     "quick_ratio": 0.945,
     "debt_to_equity": 93.412,
-    "dividend_yield": 354.0
+    "dividend_yield": 346.0
   },
   {
     "ticker": "PENG",
@@ -11520,7 +11492,7 @@
     "mcap_sort": 1.058168256,
     "fcf_yield": 0,
     "roe": 16.89,
-    "pe": 8.235239,
+    "pe": 8.382159,
     "pbr": 1.3353378,
     "revenue_growth": -3.8,
     "gross_margin": 0.0,
@@ -11533,7 +11505,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 368.0
+    "dividend_yield": 358.0
   },
   {
     "ticker": "PFS",
@@ -11548,7 +11520,7 @@
     "mcap_sort": 2.514482688,
     "fcf_yield": 0,
     "roe": 11.02,
-    "pe": 8.100841,
+    "pe": 8.033333,
     "pbr": 0.87780005,
     "revenue_growth": 8.7,
     "gross_margin": 0.0,
@@ -11561,7 +11533,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 508.0
+    "dividend_yield": 498.0
   },
   {
     "ticker": "PGNY",
@@ -11617,7 +11589,7 @@
     "current_ratio": 1.699,
     "quick_ratio": 1.152,
     "debt_to_equity": 74.361,
-    "dividend_yield": 175.0
+    "dividend_yield": 168.0
   },
   {
     "ticker": "PI",
@@ -11673,7 +11645,7 @@
     "current_ratio": 2.151,
     "quick_ratio": 2.12,
     "debt_to_equity": 11.489,
-    "dividend_yield": 145.0
+    "dividend_yield": 146.0
   },
   {
     "ticker": "PJT",
@@ -11688,7 +11660,7 @@
     "mcap_sort": 5.170763776,
     "fcf_yield": 0,
     "roe": 32.85,
-    "pe": 18.37535,
+    "pe": 18.742857,
     "pbr": 9.163931,
     "revenue_growth": -13.9,
     "gross_margin": 94.89,
@@ -11701,7 +11673,7 @@
     "current_ratio": 1.187,
     "quick_ratio": 1.187,
     "debt_to_equity": 40.774,
-    "dividend_yield": 78.0
+    "dividend_yield": 76.0
   },
   {
     "ticker": "PLAB",
@@ -11716,8 +11688,8 @@
     "mcap_sort": 1.11757504,
     "fcf_yield": 1.08,
     "roe": 10.43,
-    "pe": 6.6971836,
-    "pbr": 0.8642705,
+    "pe": 9.100479,
+    "pbr": 0.8255925,
     "revenue_growth": 2.1,
     "gross_margin": 32.89,
     "operating_margin": 21.58,
@@ -11757,7 +11729,7 @@
     "current_ratio": 0.544,
     "quick_ratio": 0.252,
     "debt_to_equity": 31.984,
-    "dividend_yield": 107.0
+    "dividend_yield": 103.0
   },
   {
     "ticker": "PLUS",
@@ -11772,7 +11744,7 @@
     "mcap_sort": 2.73944192,
     "fcf_yield": 0.81,
     "roe": 11.63,
-    "pe": 21.923077,
+    "pe": 22.106918,
     "pbr": 2.6484993,
     "revenue_growth": 9.7,
     "gross_margin": 25.2,
@@ -11785,7 +11757,7 @@
     "current_ratio": 1.991,
     "quick_ratio": 1.498,
     "debt_to_equity": 13.912,
-    "dividend_yield": 110.0
+    "dividend_yield": 102.0
   },
   {
     "ticker": "PLXS",
@@ -11816,34 +11788,6 @@
     "dividend_yield": 0.0
   },
   {
-    "ticker": "PMT",
-    "name": "PennyMac Mortgage Investment Tr",
-    "country": "US",
-    "currency": "USD",
-    "sector": "Real Estate",
-    "industry": "REIT - Mortgage",
-    "price": 8.06,
-    "tradingview_symbol": "NYSE:PMT",
-    "mcap_display": 0.7,
-    "mcap_sort": 0.702851072,
-    "fcf_yield": 0,
-    "roe": 4.51,
-    "pe": 16.791668,
-    "pbr": 0.56609076,
-    "revenue_growth": 0,
-    "gross_margin": 70.14,
-    "operating_margin": 16.7,
-    "profit_margin": 21.74,
-    "revenue": 379641984,
-    "ebitda": null,
-    "operating_cashflow": -11516928000,
-    "free_cashflow": null,
-    "current_ratio": 1.9,
-    "quick_ratio": 1.493,
-    "debt_to_equity": 1389.735,
-    "dividend_yield": 1550.0
-  },
-  {
     "ticker": "POOL",
     "name": "Pool Corporation",
     "country": "US",
@@ -11869,7 +11813,7 @@
     "current_ratio": 2.463,
     "quick_ratio": 0.795,
     "debt_to_equity": 123.764,
-    "dividend_yield": 261.0
+    "dividend_yield": 259.0
   },
   {
     "ticker": "POWI",
@@ -11897,7 +11841,7 @@
     "current_ratio": 7.879,
     "quick_ratio": 5.139,
     "debt_to_equity": null,
-    "dividend_yield": 187.0
+    "dividend_yield": 191.0
   },
   {
     "ticker": "POWL",
@@ -11968,7 +11912,7 @@
     "mcap_sort": 1.721196416,
     "fcf_yield": 12.86,
     "roe": 17.77,
-    "pe": 9.575862,
+    "pe": 9.709791,
     "pbr": 1.6448499,
     "revenue_growth": 1.9,
     "gross_margin": 80.09,
@@ -11981,7 +11925,7 @@
     "current_ratio": 4.536,
     "quick_ratio": 4.432,
     "debt_to_equity": 10.538,
-    "dividend_yield": 250.0
+    "dividend_yield": 245.0
   },
   {
     "ticker": "PRG",
@@ -12009,7 +11953,7 @@
     "current_ratio": 4.343,
     "quick_ratio": 3.379,
     "debt_to_equity": 107.159,
-    "dividend_yield": 129.0
+    "dividend_yield": 122.0
   },
   {
     "ticker": "PRGO",
@@ -12037,7 +11981,7 @@
     "current_ratio": 2.354,
     "quick_ratio": 1.132,
     "debt_to_equity": 141.944,
-    "dividend_yield": 746.0
+    "dividend_yield": 691.0
   },
   {
     "ticker": "PRGS",
@@ -12093,7 +12037,7 @@
     "current_ratio": 1.143,
     "quick_ratio": 1.036,
     "debt_to_equity": 80.935,
-    "dividend_yield": 46.0
+    "dividend_yield": 42.0
   },
   {
     "ticker": "PRK",
@@ -12121,7 +12065,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 284.0
+    "dividend_yield": 280.0
   },
   {
     "ticker": "PRKS",
@@ -12136,7 +12080,7 @@
     "mcap_sort": 1.44899264,
     "fcf_yield": 9.04,
     "roe": 0,
-    "pe": 12.555118,
+    "pe": 12.312741,
     "pbr": -2.7170484,
     "revenue_growth": -1.1,
     "gross_margin": 46.03,
@@ -12164,7 +12108,7 @@
     "mcap_sort": 1.841954048,
     "fcf_yield": 2.07,
     "roe": 5.13,
-    "pe": 53.583332,
+    "pe": 52.849316,
     "pbr": 2.6245792,
     "revenue_growth": 14.0,
     "gross_margin": 45.21,
@@ -12248,7 +12192,7 @@
     "mcap_sort": 5.049038848,
     "fcf_yield": 2.0,
     "roe": 12.33,
-    "pe": 30.640448,
+    "pe": 30.526117,
     "pbr": 3.3826053,
     "revenue_growth": 13.9,
     "gross_margin": 17.67,
@@ -12261,7 +12205,7 @@
     "current_ratio": 1.239,
     "quick_ratio": 0.453,
     "debt_to_equity": 24.778,
-    "dividend_yield": 84.0
+    "dividend_yield": 86.0
   },
   {
     "ticker": "PTCT",
@@ -12317,7 +12261,7 @@
     "current_ratio": 1.731,
     "quick_ratio": 1.504,
     "debt_to_equity": 41.83,
-    "dividend_yield": 406.0
+    "dividend_yield": 363.0
   },
   {
     "ticker": "PTGX",
@@ -12360,7 +12304,7 @@
     "mcap_sort": 2.563640064,
     "fcf_yield": 15.53,
     "roe": 0,
-    "pe": 18.548388,
+    "pe": 19.166666,
     "pbr": -479.16666,
     "revenue_growth": 1.5,
     "gross_margin": 54.82,
@@ -12388,7 +12332,7 @@
     "mcap_sort": 0.555424768,
     "fcf_yield": 15.95,
     "roe": 0,
-    "pe": 22.480001,
+    "pe": 22.184212,
     "pbr": -1.246304,
     "revenue_growth": -10.5,
     "gross_margin": 20.5,
@@ -12513,7 +12457,7 @@
     "current_ratio": 1.648,
     "quick_ratio": 1.021,
     "debt_to_equity": 75.646,
-    "dividend_yield": 27.0
+    "dividend_yield": 25.0
   },
   {
     "ticker": "RCUS",
@@ -12569,7 +12513,7 @@
     "current_ratio": 1.536,
     "quick_ratio": 0.632,
     "debt_to_equity": 27.84,
-    "dividend_yield": 285.0
+    "dividend_yield": 273.0
   },
   {
     "ticker": "RDNT",
@@ -12653,7 +12597,7 @@
     "current_ratio": 3.516,
     "quick_ratio": 2.679,
     "debt_to_equity": 4.85,
-    "dividend_yield": 308.0
+    "dividend_yield": 290.0
   },
   {
     "ticker": "REYN",
@@ -12681,7 +12625,7 @@
     "current_ratio": 1.802,
     "quick_ratio": 0.588,
     "debt_to_equity": 70.326,
-    "dividend_yield": 397.0
+    "dividend_yield": 398.0
   },
   {
     "ticker": "REX",
@@ -12765,7 +12709,7 @@
     "current_ratio": 1.477,
     "quick_ratio": 0.797,
     "debt_to_equity": 20.18,
-    "dividend_yield": 679.0
+    "dividend_yield": 690.0
   },
   {
     "ticker": "RHP",
@@ -12793,7 +12737,7 @@
     "current_ratio": 1.108,
     "quick_ratio": 0.642,
     "debt_to_equity": 259.443,
-    "dividend_yield": 374.0
+    "dividend_yield": 388.0
   },
   {
     "ticker": "RITM",
@@ -12821,7 +12765,7 @@
     "current_ratio": 1.039,
     "quick_ratio": 0.377,
     "debt_to_equity": 402.382,
-    "dividend_yield": 1242.0
+    "dividend_yield": 1145.0
   },
   {
     "ticker": "RNG",
@@ -12849,7 +12793,7 @@
     "current_ratio": 1.065,
     "quick_ratio": 0.718,
     "debt_to_equity": 563.12,
-    "dividend_yield": 73.0
+    "dividend_yield": 70.0
   },
   {
     "ticker": "RNST",
@@ -12877,7 +12821,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 286.0
+    "dividend_yield": 287.0
   },
   {
     "ticker": "ROAD",
@@ -12892,7 +12836,7 @@
     "mcap_sort": 4.252558336,
     "fcf_yield": 1.3,
     "roe": 13.95,
-    "pe": 28.363985,
+    "pe": 29.376984,
     "pbr": 3.7706923,
     "revenue_growth": 21.8,
     "gross_margin": 15.21,
@@ -12989,7 +12933,7 @@
     "current_ratio": 0.844,
     "quick_ratio": 0.622,
     "debt_to_equity": 1337.171,
-    "dividend_yield": 219.0
+    "dividend_yield": 213.0
   },
   {
     "ticker": "RSI",
@@ -13073,7 +13017,7 @@
     "current_ratio": 1.444,
     "quick_ratio": 0.344,
     "debt_to_equity": 60.988,
-    "dividend_yield": 130.0
+    "dividend_yield": 128.0
   },
   {
     "ticker": "RUSHB",
@@ -13088,7 +13032,7 @@
     "mcap_sort": 5.9728768,
     "fcf_yield": 1.71,
     "roe": 11.96,
-    "pe": 21.970087,
+    "pe": 22.352175,
     "pbr": 2.5080497,
     "revenue_growth": 12.4,
     "gross_margin": 19.4,
@@ -13101,7 +13045,7 @@
     "current_ratio": 1.444,
     "quick_ratio": 0.344,
     "debt_to_equity": 60.988,
-    "dividend_yield": 108.0
+    "dividend_yield": 109.0
   },
   {
     "ticker": "RXO",
@@ -13157,7 +13101,7 @@
     "current_ratio": 38.498,
     "quick_ratio": 37.348,
     "debt_to_equity": 181.412,
-    "dividend_yield": 803.0
+    "dividend_yield": 821.0
   },
   {
     "ticker": "SABR",
@@ -13241,7 +13185,7 @@
     "current_ratio": 0.951,
     "quick_ratio": 0.183,
     "debt_to_equity": 444.993,
-    "dividend_yield": 293.0
+    "dividend_yield": 283.0
   },
   {
     "ticker": "SBCF",
@@ -13256,7 +13200,7 @@
     "mcap_sort": 2.688955648,
     "fcf_yield": 0,
     "roe": 6.98,
-    "pe": 16.89091,
+    "pe": 16.589287,
     "pbr": 1.027617,
     "revenue_growth": 40.1,
     "gross_margin": 0.0,
@@ -13269,7 +13213,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 289.0
+    "dividend_yield": 287.0
   },
   {
     "ticker": "SBH",
@@ -13325,7 +13269,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 511.0
+    "dividend_yield": 516.0
   },
   {
     "ticker": "SCHL",
@@ -13353,7 +13297,7 @@
     "current_ratio": 1.329,
     "quick_ratio": 0.834,
     "debt_to_equity": 105.651,
-    "dividend_yield": 275.0
+    "dividend_yield": 293.0
   },
   {
     "ticker": "SCL",
@@ -13381,7 +13325,7 @@
     "current_ratio": 1.323,
     "quick_ratio": 0.808,
     "debt_to_equity": 56.666,
-    "dividend_yield": 268.0
+    "dividend_yield": 269.0
   },
   {
     "ticker": "SCSC",
@@ -13493,7 +13437,7 @@
     "current_ratio": 2.099,
     "quick_ratio": 1.675,
     "debt_to_equity": 165.354,
-    "dividend_yield": 70.0
+    "dividend_yield": 68.0
   },
   {
     "ticker": "SEZL",
@@ -13549,7 +13493,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 256.0
+    "dividend_yield": 246.0
   },
   {
     "ticker": "SFNC",
@@ -13564,7 +13508,7 @@
     "mcap_sort": 2.588593664,
     "fcf_yield": 0,
     "roe": 7.77,
-    "pe": 9.447369,
+    "pe": 9.300519,
     "pbr": 0.77440786,
     "revenue_growth": 0,
     "gross_margin": 0.0,
@@ -13577,7 +13521,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 485.0
+    "dividend_yield": 479.0
   },
   {
     "ticker": "SHAK",
@@ -13633,7 +13577,7 @@
     "current_ratio": 0.714,
     "quick_ratio": 0.361,
     "debt_to_equity": 81.106,
-    "dividend_yield": 116.0
+    "dividend_yield": 112.0
   },
   {
     "ticker": "SHO",
@@ -13661,7 +13605,7 @@
     "current_ratio": 4.155,
     "quick_ratio": 3.009,
     "debt_to_equity": 53.174,
-    "dividend_yield": 290.0
+    "dividend_yield": 297.0
   },
   {
     "ticker": "SHOO",
@@ -13689,7 +13633,7 @@
     "current_ratio": 1.857,
     "quick_ratio": 1.03,
     "debt_to_equity": 36.63,
-    "dividend_yield": 265.0
+    "dividend_yield": 278.0
   },
   {
     "ticker": "SIG",
@@ -13717,7 +13661,7 @@
     "current_ratio": 1.562,
     "quick_ratio": 0.238,
     "debt_to_equity": 70.849,
-    "dividend_yield": 137.0
+    "dividend_yield": 145.0
   },
   {
     "ticker": "SKT",
@@ -13745,7 +13689,7 @@
     "current_ratio": 0.455,
     "quick_ratio": 0.202,
     "debt_to_equity": 246.811,
-    "dividend_yield": 341.0
+    "dividend_yield": 337.0
   },
   {
     "ticker": "SKY",
@@ -13788,7 +13732,7 @@
     "mcap_sort": 3.109292288,
     "fcf_yield": -0.69,
     "roe": 15.05,
-    "pe": 7.562442,
+    "pe": 7.9215117,
     "pbr": 1.111655,
     "revenue_growth": 6.4,
     "gross_margin": 30.39,
@@ -13829,7 +13773,7 @@
     "current_ratio": 2.905,
     "quick_ratio": 0.809,
     "debt_to_equity": 142.398,
-    "dividend_yield": 493.0
+    "dividend_yield": 471.0
   },
   {
     "ticker": "SLVM",
@@ -13844,7 +13788,7 @@
     "mcap_sort": 1.492558848,
     "fcf_yield": -4.32,
     "roe": 10.37,
-    "pe": 9.876315,
+    "pe": 10.007999,
     "pbr": 2.0185015,
     "revenue_growth": -2.6,
     "gross_margin": 20.48,
@@ -13857,7 +13801,7 @@
     "current_ratio": 1.295,
     "quick_ratio": 0.384,
     "debt_to_equity": 143.243,
-    "dividend_yield": 542.0
+    "dividend_yield": 480.0
   },
   {
     "ticker": "SM",
@@ -13872,7 +13816,7 @@
     "mcap_sort": 7.024726528,
     "fcf_yield": 28.56,
     "roe": 15.02,
-    "pe": 6.483731,
+    "pe": 6.400428,
     "pbr": 0.90556544,
     "revenue_growth": 161.1,
     "gross_margin": 85.41,
@@ -13885,7 +13829,7 @@
     "current_ratio": 0.57,
     "quick_ratio": 0.507,
     "debt_to_equity": 91.051,
-    "dividend_yield": 314.0
+    "dividend_yield": 294.0
   },
   {
     "ticker": "SMP",
@@ -13969,7 +13913,7 @@
     "current_ratio": 2.063,
     "quick_ratio": 1.869,
     "debt_to_equity": 12.695,
-    "dividend_yield": 146.0
+    "dividend_yield": 144.0
   },
   {
     "ticker": "SNEX",
@@ -13984,7 +13928,7 @@
     "mcap_sort": 4.500338688,
     "fcf_yield": 0,
     "roe": 19.78,
-    "pe": 8.814286,
+    "pe": 8.920482,
     "pbr": 1.5271018,
     "revenue_growth": 14.3,
     "gross_margin": 1.72,
@@ -14193,7 +14137,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 346.0
+    "dividend_yield": 344.0
   },
   {
     "ticker": "STC",
@@ -14221,7 +14165,7 @@
     "current_ratio": 1.679,
     "quick_ratio": 1.663,
     "debt_to_equity": 46.833,
-    "dividend_yield": 487.0
+    "dividend_yield": 473.0
   },
   {
     "ticker": "STEP",
@@ -14249,7 +14193,7 @@
     "current_ratio": 0.592,
     "quick_ratio": 0.589,
     "debt_to_equity": 118.011,
-    "dividend_yield": 332.0
+    "dividend_yield": 313.0
   },
   {
     "ticker": "STRA",
@@ -14264,7 +14208,7 @@
     "mcap_sort": 1.112706176,
     "fcf_yield": 13.27,
     "roe": 0.6,
-    "pe": 154.0909,
+    "pe": 158.90625,
     "pbr": 0.7663903,
     "revenue_growth": 1.6,
     "gross_margin": 49.19,
@@ -14277,7 +14221,7 @@
     "current_ratio": 1.078,
     "quick_ratio": 0.884,
     "debt_to_equity": 6.82,
-    "dividend_yield": 468.0
+    "dividend_yield": 472.0
   },
   {
     "ticker": "SUPN",
@@ -14333,7 +14277,7 @@
     "current_ratio": 3.191,
     "quick_ratio": 2.106,
     "debt_to_equity": 72.455,
-    "dividend_yield": 65.0
+    "dividend_yield": 66.0
   },
   {
     "ticker": "SXT",
@@ -14361,7 +14305,7 @@
     "current_ratio": 3.971,
     "quick_ratio": 1.289,
     "debt_to_equity": 61.428,
-    "dividend_yield": 130.0
+    "dividend_yield": 131.0
   },
   {
     "ticker": "TALO",
@@ -14432,7 +14376,7 @@
     "mcap_sort": 2.991522048,
     "fcf_yield": 11.58,
     "roe": 109.61,
-    "pe": 6.8905263,
+    "pe": 6.8187494,
     "pbr": 4.901168,
     "revenue_growth": -4.1,
     "gross_margin": 60.87,
@@ -14473,7 +14417,7 @@
     "current_ratio": 4.009,
     "quick_ratio": 3.894,
     "debt_to_equity": 23.698,
-    "dividend_yield": 47.0
+    "dividend_yield": 46.0
   },
   {
     "ticker": "TDW",
@@ -14544,7 +14488,7 @@
     "mcap_sort": 1.198946048,
     "fcf_yield": 0,
     "roe": 5.31,
-    "pe": 25.968912,
+    "pe": 25.571428,
     "pbr": 1.284272,
     "revenue_growth": 19.0,
     "gross_margin": 0.0,
@@ -14585,7 +14529,7 @@
     "current_ratio": 2.011,
     "quick_ratio": 0.912,
     "debt_to_equity": 49.19,
-    "dividend_yield": 82.0
+    "dividend_yield": 83.0
   },
   {
     "ticker": "TGTX",
@@ -14725,7 +14669,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 349.0
+    "dividend_yield": 347.0
   },
   {
     "ticker": "TNC",
@@ -14740,7 +14684,7 @@
     "mcap_sort": 1.247331328,
     "fcf_yield": 1.29,
     "roe": 3.84,
-    "pe": 54.31852,
+    "pe": 53.525547,
     "pbr": 2.2790987,
     "revenue_growth": 6.3,
     "gross_margin": 38.73,
@@ -14753,7 +14697,7 @@
     "current_ratio": 2.183,
     "quick_ratio": 1.256,
     "debt_to_equity": 71.81,
-    "dividend_yield": 181.0
+    "dividend_yield": 177.0
   },
   {
     "ticker": "TNDM",
@@ -14792,9 +14736,9 @@
     "industry": "Engineering & Construction",
     "price": 102.36,
     "tradingview_symbol": "NYSE:TPC",
-    "mcap_display": 5.38,
-    "mcap_sort": 5.380974592,
-    "fcf_yield": 10.97,
+    "mcap_display": 5.39,
+    "mcap_sort": 5.38564096,
+    "fcf_yield": 10.96,
     "roe": 14.9,
     "pe": 38.92015,
     "pbr": 4.1350894,
@@ -14809,7 +14753,7 @@
     "current_ratio": 1.272,
     "quick_ratio": 1.079,
     "debt_to_equity": 34.672,
-    "dividend_yield": 38.0
+    "dividend_yield": 35.0
   },
   {
     "ticker": "TR",
@@ -14893,7 +14837,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 266.0
+    "dividend_yield": 263.0
   },
   {
     "ticker": "TRN",
@@ -14921,7 +14865,7 @@
     "current_ratio": 2.203,
     "quick_ratio": 1.02,
     "debt_to_equity": 482.729,
-    "dividend_yield": 468.0
+    "dividend_yield": 456.0
   },
   {
     "ticker": "TRNO",
@@ -14936,7 +14880,7 @@
     "mcap_sort": 7.184037376,
     "fcf_yield": 3.8,
     "roe": 8.25,
-    "pe": 19.482143,
+    "pe": 19.598803,
     "pbr": 1.5721216,
     "revenue_growth": 13.7,
     "gross_margin": 75.87,
@@ -14949,7 +14893,7 @@
     "current_ratio": 1.111,
     "quick_ratio": 1.038,
     "debt_to_equity": 19.665,
-    "dividend_yield": 360.0
+    "dividend_yield": 348.0
   },
   {
     "ticker": "TRST",
@@ -14977,7 +14921,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 327.0
+    "dividend_yield": 331.0
   },
   {
     "ticker": "TRUP",
@@ -15089,7 +15033,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 350.0
+    "dividend_yield": 340.0
   },
   {
     "ticker": "UCTT",
@@ -15145,7 +15089,7 @@
     "current_ratio": 1.404,
     "quick_ratio": 1.068,
     "debt_to_equity": 124.885,
-    "dividend_yield": 424.0
+    "dividend_yield": 418.0
   },
   {
     "ticker": "UFCS",
@@ -15173,7 +15117,7 @@
     "current_ratio": 0.362,
     "quick_ratio": 0.26,
     "debt_to_equity": 15.596,
-    "dividend_yield": 168.0
+    "dividend_yield": 167.0
   },
   {
     "ticker": "UFPT",
@@ -15188,7 +15132,7 @@
     "mcap_sort": 2.496388608,
     "fcf_yield": 1.73,
     "roe": 17.21,
-    "pe": 32.353413,
+    "pe": 32.747967,
     "pbr": 5.13964,
     "revenue_growth": 11.6,
     "gross_margin": 28.95,
@@ -15229,7 +15173,7 @@
     "current_ratio": 3.141,
     "quick_ratio": 1.619,
     "debt_to_equity": 3.64,
-    "dividend_yield": 76.0
+    "dividend_yield": 78.0
   },
   {
     "ticker": "UNFI",
@@ -15313,7 +15257,7 @@
     "current_ratio": 3.077,
     "quick_ratio": 0.469,
     "debt_to_equity": 217.388,
-    "dividend_yield": 463.0
+    "dividend_yield": 506.0
   },
   {
     "ticker": "UPWK",
@@ -15384,7 +15328,7 @@
     "mcap_sort": 2.941414144,
     "fcf_yield": 1.67,
     "roe": 20.01,
-    "pe": 22.096983,
+    "pe": 22.33769,
     "pbr": 3.9989858,
     "revenue_growth": 4.1,
     "gross_margin": 54.38,
@@ -15397,7 +15341,7 @@
     "current_ratio": 22.29,
     "quick_ratio": 20.729,
     "debt_to_equity": 0.587,
-    "dividend_yield": 24.0
+    "dividend_yield": 23.0
   },
   {
     "ticker": "USPH",
@@ -15425,7 +15369,7 @@
     "current_ratio": 1.417,
     "quick_ratio": 1.255,
     "debt_to_equity": 53.333,
-    "dividend_yield": 192.0
+    "dividend_yield": 188.0
   },
   {
     "ticker": "UTI",
@@ -15440,8 +15384,8 @@
     "mcap_sort": 1.460118144,
     "fcf_yield": -0.74,
     "roe": 9.7,
-    "pe": 41.40625,
-    "pbr": 4.2406783,
+    "pe": 42.741936,
+    "pbr": 4.0096836,
     "revenue_growth": 6.0,
     "gross_margin": 54.52,
     "operating_margin": 5.2,
@@ -15481,7 +15425,7 @@
     "current_ratio": 0.504,
     "quick_ratio": 0.222,
     "debt_to_equity": 155.441,
-    "dividend_yield": 352.0
+    "dividend_yield": 348.0
   },
   {
     "ticker": "UVV",
@@ -15509,7 +15453,7 @@
     "current_ratio": 2.544,
     "quick_ratio": 0.666,
     "debt_to_equity": 86.511,
-    "dividend_yield": 956.0
+    "dividend_yield": 940.0
   },
   {
     "ticker": "VAC",
@@ -15537,7 +15481,7 @@
     "current_ratio": 4.258,
     "quick_ratio": 0.604,
     "debt_to_equity": 257.905,
-    "dividend_yield": 268.0
+    "dividend_yield": 266.0
   },
   {
     "ticker": "VCEL",
@@ -15552,7 +15496,7 @@
     "mcap_sort": 3.22457088,
     "fcf_yield": 1.55,
     "roe": 9.44,
-    "pe": 100.30158,
+    "pe": 98.734375,
     "pbr": 8.396226,
     "revenue_growth": 26.5,
     "gross_margin": 74.47,
@@ -15593,7 +15537,7 @@
     "current_ratio": 2.436,
     "quick_ratio": 2.299,
     "debt_to_equity": 41.62,
-    "dividend_yield": 176.0
+    "dividend_yield": 185.0
   },
   {
     "ticker": "VCYT",
@@ -15636,7 +15580,7 @@
     "mcap_sort": 2.214190848,
     "fcf_yield": 3.39,
     "roe": 2.92,
-    "pe": 88.32927,
+    "pe": 95.302635,
     "pbr": 2.3962815,
     "revenue_growth": 26.2,
     "gross_margin": 37.85,
@@ -15664,7 +15608,7 @@
     "mcap_sort": 3.436674048,
     "fcf_yield": 0,
     "roe": 0,
-    "pe": 7.1654353,
+    "pe": 7.1973295,
     "pbr": 22.313707,
     "revenue_growth": 7.2,
     "gross_margin": 11.71,
@@ -15677,7 +15621,7 @@
     "current_ratio": 1.429,
     "quick_ratio": 1.058,
     "debt_to_equity": 645.73,
-    "dividend_yield": 121.0
+    "dividend_yield": 107.0
   },
   {
     "ticker": "VIR",
@@ -15720,7 +15664,7 @@
     "mcap_sort": 11.329316864,
     "fcf_yield": 0,
     "roe": 57.03,
-    "pe": 7.553468,
+    "pe": 7.6754775,
     "pbr": 2.3002112,
     "revenue_growth": 46.3,
     "gross_margin": 66.26,
@@ -15733,7 +15677,7 @@
     "current_ratio": 1.15,
     "quick_ratio": 1.139,
     "debt_to_equity": 378.937,
-    "dividend_yield": 179.0
+    "dividend_yield": 184.0
   },
   {
     "ticker": "VRRM",
@@ -15789,7 +15733,7 @@
     "current_ratio": 2.083,
     "quick_ratio": 2.076,
     "debt_to_equity": 43.518,
-    "dividend_yield": 978.0
+    "dividend_yield": 953.0
   },
   {
     "ticker": "VSAT",
@@ -15845,7 +15789,7 @@
     "current_ratio": 3.634,
     "quick_ratio": 1.119,
     "debt_to_equity": 34.726,
-    "dividend_yield": 21.0
+    "dividend_yield": 20.0
   },
   {
     "ticker": "VSH",
@@ -15873,7 +15817,7 @@
     "current_ratio": 3.314,
     "quick_ratio": 1.965,
     "debt_to_equity": 28.985,
-    "dividend_yield": 151.0
+    "dividend_yield": 155.0
   },
   {
     "ticker": "VSNT",
@@ -15901,7 +15845,7 @@
     "current_ratio": 2.084,
     "quick_ratio": 1.925,
     "debt_to_equity": 38.922,
-    "dividend_yield": 412.0
+    "dividend_yield": 351.0
   },
   {
     "ticker": "VSTS",
@@ -15972,7 +15916,7 @@
     "mcap_sort": 1.160388352,
     "fcf_yield": -0.08,
     "roe": 7.57,
-    "pe": 14.825279,
+    "pe": 15.163498,
     "pbr": 1.0591453,
     "revenue_growth": 13.4,
     "gross_margin": 27.77,
@@ -15985,7 +15929,7 @@
     "current_ratio": 1.993,
     "quick_ratio": 1.397,
     "debt_to_equity": 89.063,
-    "dividend_yield": 137.0
+    "dividend_yield": 125.0
   },
   {
     "ticker": "VVX",
@@ -16028,7 +15972,7 @@
     "mcap_sort": 1.120847488,
     "fcf_yield": 20.03,
     "roe": 8.06,
-    "pe": 16.176472,
+    "pe": 16.5,
     "pbr": 1.1872212,
     "revenue_growth": -20.4,
     "gross_margin": 27.76,
@@ -16056,7 +16000,7 @@
     "mcap_sort": 1.221156096,
     "fcf_yield": 0,
     "roe": 12.86,
-    "pe": 11.419006,
+    "pe": 11.493478,
     "pbr": 1.5454997,
     "revenue_growth": 0.5,
     "gross_margin": 0.0,
@@ -16069,7 +16013,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 365.0
+    "dividend_yield": 363.0
   },
   {
     "ticker": "WAFD",
@@ -16097,7 +16041,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 450.0
+    "dividend_yield": 449.0
   },
   {
     "ticker": "WAY",
@@ -16153,7 +16097,7 @@
     "current_ratio": 1.891,
     "quick_ratio": 0.959,
     "debt_to_equity": 102.709,
-    "dividend_yield": 580.0
+    "dividend_yield": 556.0
   },
   {
     "ticker": "WDFC",
@@ -16181,7 +16125,7 @@
     "current_ratio": 2.574,
     "quick_ratio": 1.716,
     "debt_to_equity": 36.837,
-    "dividend_yield": 190.0
+    "dividend_yield": 186.0
   },
   {
     "ticker": "WEN",
@@ -16209,7 +16153,7 @@
     "current_ratio": 1.888,
     "quick_ratio": 1.473,
     "debt_to_equity": 3256.425,
-    "dividend_yield": 291.0
+    "dividend_yield": 288.0
   },
   {
     "ticker": "WERN",
@@ -16221,7 +16165,7 @@
     "price": 26.25,
     "tradingview_symbol": "NASDAQ:WERN",
     "mcap_display": 1.57,
-    "mcap_sort": 1.573690496,
+    "mcap_sort": 1.574400384,
     "fcf_yield": 3.28,
     "roe": -1.99,
     "pe": 0,
@@ -16237,7 +16181,7 @@
     "current_ratio": 1.418,
     "quick_ratio": 1.181,
     "debt_to_equity": 73.182,
-    "dividend_yield": 212.0
+    "dividend_yield": 213.0
   },
   {
     "ticker": "WGO",
@@ -16252,7 +16196,7 @@
     "mcap_sort": 0.663579968,
     "fcf_yield": 8.77,
     "roe": 1.85,
-    "pe": 29.112501,
+    "pe": 29.858976,
     "pbr": 0.53609246,
     "revenue_growth": -9.9,
     "gross_margin": 12.72,
@@ -16265,7 +16209,7 @@
     "current_ratio": 2.448,
     "quick_ratio": 0.83,
     "debt_to_equity": 39.147,
-    "dividend_yield": 637.0
+    "dividend_yield": 618.0
   },
   {
     "ticker": "WHD",
@@ -16293,7 +16237,7 @@
     "current_ratio": 3.055,
     "quick_ratio": 2.045,
     "debt_to_equity": 3.053,
-    "dividend_yield": 105.0
+    "dividend_yield": 104.0
   },
   {
     "ticker": "WINA",
@@ -16321,7 +16265,7 @@
     "current_ratio": 3.195,
     "quick_ratio": 2.961,
     "debt_to_equity": null,
-    "dividend_yield": 166.0
+    "dividend_yield": 168.0
   },
   {
     "ticker": "WK",
@@ -16405,7 +16349,7 @@
     "current_ratio": 0.778,
     "quick_ratio": 0.581,
     "debt_to_equity": 180.22,
-    "dividend_yield": 316.0
+    "dividend_yield": 308.0
   },
   {
     "ticker": "WOR",
@@ -16433,7 +16377,7 @@
     "current_ratio": 2.626,
     "quick_ratio": 1.411,
     "debt_to_equity": 31.394,
-    "dividend_yield": 121.0
+    "dividend_yield": 120.0
   },
   {
     "ticker": "WRBY",
@@ -16517,7 +16461,7 @@
     "current_ratio": 1.814,
     "quick_ratio": 0.833,
     "debt_to_equity": 152.597,
-    "dividend_yield": 194.0
+    "dividend_yield": 176.0
   },
   {
     "ticker": "WSBC",
@@ -16545,7 +16489,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 503.0
+    "dividend_yield": 495.0
   },
   {
     "ticker": "WSC",
@@ -16573,7 +16517,7 @@
     "current_ratio": 0.777,
     "quick_ratio": 0.611,
     "debt_to_equity": 390.416,
-    "dividend_yield": 161.0
+    "dividend_yield": 159.0
   },
   {
     "ticker": "WSFS",
@@ -16601,7 +16545,7 @@
     "current_ratio": null,
     "quick_ratio": null,
     "debt_to_equity": null,
-    "dividend_yield": 118.0
+    "dividend_yield": 116.0
   },
   {
     "ticker": "WT",
@@ -16616,7 +16560,7 @@
     "mcap_sort": 2.72345472,
     "fcf_yield": 6.03,
     "roe": 26.95,
-    "pe": 24.391891,
+    "pe": 24.726027,
     "pbr": 5.966942,
     "revenue_growth": 42.8,
     "gross_margin": 54.02,
@@ -16629,7 +16573,7 @@
     "current_ratio": 3.542,
     "quick_ratio": 3.429,
     "debt_to_equity": 238.041,
-    "dividend_yield": 65.0
+    "dividend_yield": 66.0
   },
   {
     "ticker": "WU",
@@ -16657,7 +16601,7 @@
     "current_ratio": 0.315,
     "quick_ratio": 0.259,
     "debt_to_equity": 324.287,
-    "dividend_yield": 1591.0
+    "dividend_yield": 1538.0
   },
   {
     "ticker": "WWW",
@@ -16672,7 +16616,7 @@
     "mcap_sort": 1.91016064,
     "fcf_yield": 7.2,
     "roe": 33.5,
-    "pe": 13.000001,
+    "pe": 13.073034,
     "pbr": 3.7184405,
     "revenue_growth": 7.5,
     "gross_margin": 47.31,
@@ -16685,7 +16629,7 @@
     "current_ratio": 1.849,
     "quick_ratio": 0.949,
     "debt_to_equity": 128.245,
-    "dividend_yield": 169.0
+    "dividend_yield": 172.0
   },
   {
     "ticker": "XHR",
@@ -16713,7 +16657,7 @@
     "current_ratio": 2.089,
     "quick_ratio": 1.464,
     "debt_to_equity": 119.568,
-    "dividend_yield": 277.0
+    "dividend_yield": 282.0
   },
   {
     "ticker": "XNCR",
@@ -16825,7 +16769,7 @@
     "current_ratio": 0.991,
     "quick_ratio": 0.89,
     "debt_to_equity": 83.277,
-    "dividend_yield": 115.0
+    "dividend_yield": 110.0
   },
   {
     "ticker": "ZD",
@@ -16868,7 +16812,7 @@
     "mcap_sort": 7.640502784,
     "fcf_yield": 3.89,
     "roe": 17.61,
-    "pe": 27.384613,
+    "pe": 27.064325,
     "pbr": 4.5195312,
     "revenue_growth": 8.7,
     "gross_margin": 47.72,
@@ -16881,6 +16825,6 @@
     "current_ratio": 2.851,
     "quick_ratio": 1.847,
     "debt_to_equity": 32.383,
-    "dividend_yield": 116.0
+    "dividend_yield": 112.0
   }
 ]
